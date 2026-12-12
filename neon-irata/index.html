@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon Irata v1.0 — inspired by M.U.L.E. (1983) | Neon Games</title>
+<meta name="description" content="Neon Irata v1.0: an open-source fan remake inspired by the 1983 classic M.U.L.E. Free downloads for Windows, Linux/SteamOS and Android.">
+<meta name="theme-color" content="#080614">
+<meta property="og:title" content="Neon Irata v1.0 — inspired by M.U.L.E. (1983) | Neon Games">
+<meta property="og:description" content="Neon Irata v1.0: an open-source fan remake inspired by the 1983 classic M.U.L.E. Free downloads for Windows, Linux/SteamOS and Android.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hubby72.github.io/Neon-Games/assets/img/neon-irata/hero.webp">
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=VT323&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{if(localStorage.getItem('ng-crt')==='on')document.documentElement.classList.add('crt')}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="crt-overlay" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="../index.html">NEON <span>GAMES</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#games" data-i18n="nav.games">Games</a></li>
+      <li><a href="../neon-irata/" aria-current="page">Neon Irata</a></li>
+      <li><a href="../index.html#about" data-i18n="nav.about">About</a></li>
+      <li><a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="pill" id="crt-toggle" type="button" aria-pressed="false" title="CRT scanlines"><span class="lbl">CRT:</span> <span class="state">OFF</span></button>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button><span class="sep"></span><button type="button" data-lang="de" aria-pressed="false">DE</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="game-hero" style="padding-top:0">
+    <div class="banner">
+      <img class="bg" src="../assets/img/neon-irata/hero.webp" alt="" width="1920" height="620">
+      <img class="logo-art" src="../assets/img/neon-irata/logo.webp" alt="Neon Irata" width="900" height="197">
+    </div>
+    <div class="wrap intro">
+      <span class="eyebrow" data-i18n="g.eyebrow">v1.0 · Released · MIT</span>
+      <h1>Neon Irata <span class="ver">v1.0</span></h1>
+      <p class="lead" data-i18n="g.sub">Inspired by M.U.L.E. (1983) — an open-source fan remake</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#download" data-i18n="g.dl">⬇ Download v1.0</a>
+        <a class="btn btn-ghost" href="#feedback" data-i18n="g.fb">💬 Give feedback</a>
+      </div>
+      <div class="chips" style="justify-content:center"><span class="chip" data-i18n="g.chip1">1–4 players</span><span class="chip" data-i18n="g.chip2">One pad per player</span><span class="chip">Windows</span><span class="chip">Linux / SteamOS</span><span class="chip">Android</span><span class="chip">EN / DE</span></div>
+    </div>
+  </section>
+
+  <section id="screenshots" style="padding-top:20px">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="s.kicker">Screenshots</span><h2 data-i18n="s.title">On planet Irata</h2><p data-i18n="s.sub">Real in-game captures from v1.0 — click any screenshot to enlarge.</p></div>
+      <div class="gallery">
+        <figure class="shot"><button type="button" data-full="../assets/img/neon-irata/01-title-full.png" data-index="0"><img src="../assets/img/neon-irata/01-title.webp" width="960" height="540" loading="lazy" alt="Title screen" data-i18n-alt="shot0.t"></button><figcaption><b data-i18n="shot0.t">Title screen</b><span data-i18n="shot0.c">Synthwave title screen over planet Irata — with the project's own synth soundtrack.</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/img/neon-irata/02-land-auction-full.png" data-index="1"><img src="../assets/img/neon-irata/02-land-auction.webp" width="960" height="540" loading="lazy" alt="Land auction" data-i18n-alt="shot1.t"></button><figcaption><b data-i18n="shot1.t">Land auction</b><span data-i18n="shot1.c">Normal &amp; Expert: bid for extra plots by walking up — the higher you stand, the higher your bid.</span></figcaption></figure>
+        <figure class="shot "><button type="button" data-full="../assets/img/neon-irata/03-colony-town-full.png" data-index="2"><img src="../assets/img/neon-irata/03-colony-town.webp" width="960" height="540" loading="lazy" alt="Colony town" data-i18n-alt="shot2.t"></button><figcaption><b data-i18n="shot2.t">Colony town</b><span data-i18n="shot2.c">Buy a M.U.L.E., outfit it for Food, Energy, Smithore or Crystite — or try your luck at the pub.</span></figcaption></figure>
+        <figure class="shot "><button type="button" data-full="../assets/img/neon-irata/04-goods-auction-full.png" data-index="3"><img src="../assets/img/neon-irata/04-goods-auction.webp" width="960" height="540" loading="lazy" alt="Real-time auction" data-i18n-alt="shot3.t"></button><figcaption><b data-i18n="shot3.t">Real-time auction</b><span data-i18n="shot3.c">Sellers top, buyers bottom: walk into the trading zone and meet in the middle — just like 1983.</span></figcaption></figure>
+        <figure class="shot "><button type="button" data-full="../assets/img/neon-irata/05-mountain-wampus-full.png" data-index="4"><img src="../assets/img/neon-irata/05-mountain-wampus.webp" width="960" height="540" loading="lazy" alt="Mountain Wampus" data-i18n-alt="shot4.t"></button><figcaption><b data-i18n="shot4.t">Mountain Wampus</b><span data-i18n="shot4.c">Catch the blinking Wampus in the mountains for a cash bonus — with a C64-style catch screen.</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/img/neon-irata/06-colony-ship-full.png" data-index="5"><img src="../assets/img/neon-irata/06-colony-ship.webp" width="960" height="540" loading="lazy" alt="Colony ship landing" data-i18n-alt="shot5.t"></button><figcaption><b data-i18n="shot5.t">Colony ship landing</b><span data-i18n="shot5.c">The colony ship touches down on the map — one of the animated planetary events.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="history">
+    <div class="wrap history">
+      <div>
+        <div class="section-head" style="margin-bottom:18px"><span class="kicker" data-i18n="h.kicker">The original</span><h2 data-i18n="h.title">M.U.L.E. (1983) — a multiplayer milestone</h2></div>
+        <div data-i18n="h.body">
+          <p>In 1983, the small studio <strong>Ozark Softscape</strong>, led by designer <strong>Danielle Bunten Berry</strong>, released <strong>M.U.L.E.</strong> through the young Electronic Arts — first for the <strong>Atari 800</strong>, soon followed by the <strong>Commodore 64</strong>. Four colonists land on the distant planet Irata, claim plots of land and outfit their <em>Multiple Use Labor Elements</em> to produce Food, Energy, Smithore and Crystite.</p>
+          <p>What made it legendary was how it put friends on the same couch: <strong>land grabs</strong> where everyone races for the best plot, <strong>real-time auctions</strong> where buyers and sellers physically walk toward each other, <strong>random planetary events</strong> from pirate raids to sunspot activity, and the elusive <strong>Mountain Wampus</strong> waiting to be hunted. Cooperation and competition are perfectly balanced — if the colony starves, everyone loses.</p>
+          <p>More than 40 years later, its blend of economics, chaos and table-talk still feels fresh. Many designers count it among their favourite games, and Will Wright dedicated The Sims to Dani Bunten Berry's memory.</p>
+        </div>
+        <blockquote data-i18n="h.quote">Neon Irata is our thank-you letter: the rules and pacing of the C64 original, painted in synthwave neon.</blockquote>
+      </div>
+      <ul class="facts">
+        <li><span data-i18n="f.year">Released</span><span>1983</span></li>
+        <li><span data-i18n="f.dev">Developer</span><span>Ozark Softscape</span></li>
+        <li><span data-i18n="f.design">Lead design</span><span>Danielle Bunten Berry</span></li>
+        <li><span data-i18n="f.pub">Publisher</span><span>Electronic Arts</span></li>
+        <li><span data-i18n="f.sys">Systems</span><span>Atari 800 · Commodore 64</span></li>
+        <li><span data-i18n="f.players">Players</span><span data-i18n="f.players.v">1–4, simultaneous</span></li>
+        <li><span data-i18n="f.planet">Planet</span><span data-i18n="f.planet.v">Irata ("Atari" backwards)</span></li>
+      </ul>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="n.kicker">What's new</span><h2 data-i18n="n.title">What's in Neon Irata v1.0</h2></div>
+      <div class="grid grid-3">
+        <div class="card feature glow-c"><div class="ico">🎚️</div><h3 data-i18n="n1.t">3 classic difficulty levels</h3><p data-i18n="n1.p">Beginner (6 rounds, Food/Energy/Smithore), Normal (land auctions, 6 or 12 rounds) and Expert (12 rounds with Crystite, soil samples and land auctions) — just like the C64.</p></div>
+        <div class="card feature glow-m"><div class="ico">☄️</div><h3 data-i18n="n2.t">All 8 planetary events</h3><p data-i18n="n2.p">Custom retro animations and synth SFX for every event, the classic Mountain Wampus catch screen and the colony ship landing.</p></div>
+        <div class="card feature glow-c"><div class="ico">🗺️</div><h3 data-i18n="n3.t">Terrain &amp; auction feel</h3><p data-i18n="n3.p">Terrain efficiency shown as production symbols per plot, and authentic, unhurried auction pacing.</p></div>
+        <div class="card feature glow-m"><div class="ico">📺</div><h3 data-i18n="n4.t">CRT, languages, display</h3><p data-i18n="n4.p">Switchable CRT shader modes, English &amp; German UI, Fullscreen / 1920×1080 / 1280×720 window modes.</p></div>
+        <div class="card feature glow-c"><div class="ico">🕹️</div><h3 data-i18n="n5.t">Native everywhere</h3><p data-i18n="n5.p">Runs natively on Windows, Linux/SteamOS and Android handhelds — tested on the Ayn Thor and Ayn Odin 2 Portal.</p></div>
+        <div class="card feature glow-m"><div class="ico">👥</div><h3 data-i18n="n6.t">Couch multiplayer</h3><p data-i18n="n6.p">1–4 players, one controller each — free seats are taken over by computer colonists.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="d.kicker">Download</span><h2 data-i18n="d.title">Get Neon Irata v1.0</h2><p data-i18n="d.sub">Free and open source. Pick your platform — all files are hosted on GitHub Releases.</p></div>
+      <div class="grid grid-4">
+        <article class="card dl glow-c">
+          <div class="platform">Windows</div>
+          <div class="file">NeonIrata-v1.0-Windows.zip</div>
+          <div class="size">44.7 MB</div>
+          <ol data-i18n="d.win"><li>Unzip into its own folder.</li><li>Run <code>NeonIrata.exe</code> (everything is embedded).</li><li>SmartScreen warning? “More info” → “Run anyway”.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-v1.0/NeonIrata-v1.0-Windows.zip" data-i18n="dl.btn">Download</a>
+        </article>
+        <article class="card dl glow-c">
+          <div class="platform">Android</div>
+          <div class="file">NeonIrata-v1.0-Android.apk</div>
+          <div class="size">35.8 MB</div>
+          <ol data-i18n="d.apk"><li>Copy the APK to your handheld or phone.</li><li>Allow “Install unknown apps” for your file manager.</li><li>Touch controls can be switched on/off in Options.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-v1.0/NeonIrata-v1.0-Android.apk" data-i18n="dl.btn">Download</a>
+        </article>
+        <article class="card dl glow-c">
+          <div class="platform">Linux / SteamOS</div>
+          <div class="file">NeonIrata-v1.0-Linux.tar.gz</div>
+          <div class="size">35.2 MB</div>
+          <ol data-i18n="d.tgz"><li><code>tar xzf NeonIrata-v1.0-Linux.tar.gz</code></li><li>Start <code>./start.sh</code> in the new folder.</li><li>SteamOS: add <code>start.sh</code> as a non-Steam game.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-v1.0/NeonIrata-v1.0-Linux.tar.gz" data-i18n="dl.btn">Download</a>
+        </article>
+        <article class="card dl glow-c">
+          <div class="platform">Debian / Ubuntu / Zorin</div>
+          <div class="file">NeonIrata-v1.0-Linux.deb</div>
+          <div class="size">27.1 MB</div>
+          <ol data-i18n="d.deb"><li><code>sudo apt install ./NeonIrata-v1.0-Linux.deb</code></li><li>Launch “Neon Irata” from your menu or run <code>neon-irata</code>.</li><li>amd64 only.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-v1.0/NeonIrata-v1.0-Linux.deb" data-i18n="dl.btn">Download</a>
+        </article>
+      </div>
+      <p class="releases-link"><span data-i18n="d.all">Checksums, release notes &amp; all files:</span> <a href="https://github.com/Hubby72/Neon-Games/releases/tag/neon-irata-v1.0" rel="noopener">github.com/Hubby72/Neon-Games/releases/tag/neon-irata-v1.0</a></p>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="faq" class="faq">
+    <div class="wrap" style="max-width:900px">
+      <div class="section-head"><span class="kicker">FAQ</span><h2 data-i18n="q.title">Controllers &amp; platforms</h2></div>
+      <details open><summary data-i18n="q1.q">My controller isn't detected on Linux / SteamOS — what now?</summary><div class="ans" data-i18n="q1.a">
+        <p>Native <strong>XInput</strong> controllers (e.g. the GameSir Cyclone 2) work directly on Linux, Zorin OS and SteamOS — just plug in and play.</p>
+        <p class="tip">💡 <strong>Tip:</strong> Non-XInput or wired third-party pads that aren't picked up directly on Linux? Add Neon Irata as a <strong>non-Steam game</strong> and launch it via <strong>Steam (Steam Input)</strong> — Steam translates the pad into a standard XInput device and everything works.</p>
+      </div></details>
+      <details><summary data-i18n="q2.q">How do I add Neon Irata to Steam / SteamOS?</summary><div class="ans" data-i18n="q2.a">
+        <p>Steam → <em>Games</em> → <em>Add a Non-Steam Game</em> → browse to <code>start.sh</code> (tar.gz) or <code>/usr/bin/neon-irata</code> (.deb). On Steam Deck / SteamOS do this once in Desktop Mode, then launch it from Gaming Mode.</p>
+        <p>Using the Windows build under Proton instead? Add <code>NeonIrata.exe</code> and force a Proton version under <em>Properties → Compatibility</em>.</p>
+      </div></details>
+      <details><summary data-i18n="q3.q">Does it run on Android handhelds?</summary><div class="ans" data-i18n="q3.a">
+        <p>Yes — the APK is tested on the <strong>Ayn Thor</strong> and <strong>Ayn Odin 2 Portal</strong> with their built-in controls. On phones you can enable the optional <strong>touch overlay</strong> (digital D-pad + buttons) in the options.</p>
+      </div></details>
+      <details><summary data-i18n="q4.q">How many players? Can several people share one pad?</summary><div class="ans" data-i18n="q4.a">
+        <p>1–4 players, <strong>one controller (or the keyboard) per player</strong>. Press A on your own pad to join; empty seats are filled by computer colonists.</p>
+      </div></details>
+      <details><summary data-i18n="q5.q">The window stops reacting after resizing?</summary><div class="ans" data-i18n="q5.a">
+        <p>v1.0 uses fixed display modes for exactly this reason: choose Fullscreen, 1920×1080 or 1280×720 in <em>Options → Display</em>.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="feedback">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="fb.kicker">Feedback · Neon Irata</span><h2 data-i18n="fb.title">Help balance the colony</h2><p data-i18n="fb.sub">Gameplay and balancing feedback is very welcome — especially from longer Normal and Expert games (hello, TechDweeb Discord testers!). Feedback for each game stays in its own lane.</p></div>
+      <div class="feedback-grid">
+        <div>
+          <div class="card">
+            <h3 data-i18n="fb.gh.t">Open a GitHub issue</h3>
+            <p data-i18n="fb.gh.p">Fastest way for detailed reports — pre-labelled for Neon Irata.</p>
+            <div class="issue-btns">
+              <a class="btn btn-primary" rel="noopener" href="https://github.com/Hubby72/Neon-Games/issues/new?template=neon-irata-feedback.yml&amp;labels=neon-irata,feedback&amp;title=%5BNeon%20Irata%5D%20Feedback%3A%20" data-i18n="fb.gh.fb">💡 Gameplay feedback</a>
+              <a class="btn btn-ghost" rel="noopener" href="https://github.com/Hubby72/Neon-Games/issues/new?template=neon-irata-bug.yml&amp;labels=neon-irata,bug&amp;title=%5BNeon%20Irata%5D%20Bug%3A%20" data-i18n="fb.gh.bug">🐞 Report a bug</a>
+            </div>
+          </div>
+          <div class="card" style="margin-top:24px">
+            <h3 data-i18n="fb.cm.t">Comments</h3>
+            <div id="giscus-container" class="giscus-slot"
+                 data-repo="Hubby72/Neon-Games" data-repo-id="" data-category="Neon Irata" data-category-id=""
+                 data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0"
+                 data-input-position="top" data-theme="transparent_dark" data-loading="lazy">
+              <div class="placeholder" data-i18n="fb.cm.ph"><b>Comments coming soon</b><br>The discussion board (GitHub Discussions via giscus) is being switched on. Until then, please use the issue buttons above or the form.</div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h3 data-i18n="fb.form.t">Quick feedback — no login</h3>
+          <form id="feedback-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="">
+            <input type="hidden" name="subject" value="Neon Irata v1.0 feedback">
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+            <label for="f-game" data-i18n="fb.form.game">Game</label>
+            <input id="f-game" name="game" value="Neon Irata v1.0" readonly>
+            <div class="row">
+              <div><label for="f-cat" data-i18n="fb.form.cat">Category</label>
+                <select id="f-cat" name="category"><option value="Gameplay" data-i18n="opt.gp">Gameplay</option><option value="Balancing" data-i18n="opt.bal">Balancing</option><option value="Bug" data-i18n="opt.bug">Bug</option><option value="Idea" data-i18n="opt.idea">Idea</option></select></div>
+              <div><label for="f-plat" data-i18n="fb.form.plat">Platform</label>
+                <select id="f-plat" name="platform"><option>Windows</option><option>Linux</option><option>SteamOS / Steam Deck</option><option>Android handheld</option><option data-i18n="opt.phone">Android phone</option></select></div>
+            </div>
+            <label for="f-name" data-i18n="fb.form.name">Name (optional)</label>
+            <input id="f-name" name="name" autocomplete="nickname" placeholder="Spheroid fan" data-i18n-placeholder="fb.form.name.ph">
+            <label for="f-msg" data-i18n="fb.form.msg">Message</label>
+            <textarea id="f-msg" name="message" required placeholder="What felt great, what felt off? Difficulty, rounds, prices…" data-i18n-placeholder="fb.form.msg.ph"></textarea>
+            <div style="margin-top:16px"><button class="btn btn-primary" type="submit" data-i18n="fb.form.send">Send feedback</button></div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="form-note" id="form-note" data-i18n="fb.form.note">Until the form service is switched on, “Send” opens a pre-filled GitHub issue instead.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="license" style="padding-top:20px">
+    <div class="wrap">
+      <div class="notice">
+        <div class="ico">⚖️</div>
+        <div>
+          <h3 data-i18n="l.t">License &amp; disclaimer</h3>
+          <p data-i18n="l.p">Neon Irata is released under the <strong>MIT License</strong>. It is a <strong>free, non-commercial fan remake</strong> “inspired by M.U.L.E.” and is not affiliated with or endorsed by Ozark Softscape, Electronic Arts or any other rights holder. M.U.L.E. and all related names are trademarks of their respective owners. Font: VT323 (SIL Open Font License).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+  <button class="ctrl close" type="button" aria-label="Close">✕</button>
+  <button class="ctrl prev" type="button" aria-label="Previous">‹</button>
+  <img alt="">
+  <div class="cap"></div>
+  <button class="ctrl next" type="button" aria-label="Next">›</button>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="../index.html">NEON <span>GAMES</span></a>
+      <p style="margin-top:10px" data-i18n="footer.line">Built for retro handhelds, SteamOS &amp; desktop.</p>
+    </div>
+    <div class="links">
+      <a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub · Hubby72/Neon-Games</a>
+      <a href="https://github.com/Hubby72/Neon-Games/blob/main/LICENSE" rel="noopener" data-i18n="footer.license">MIT License</a>
+    </div>
+    <p class="tag" style="width:100%" data-i18n="footer.fan">Non-commercial fan project · not affiliated with the original rights holders</p>
+  </div>
+</footer>
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

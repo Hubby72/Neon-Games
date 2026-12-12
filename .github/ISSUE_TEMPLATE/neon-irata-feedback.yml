@@ -1,0 +1,19 @@
+name: "Neon Irata · Gameplay / balancing feedback"
+description: Share gameplay or balancing feedback for Neon Irata
+title: "[Neon Irata] Feedback: "
+labels: ["neon-irata", "feedback"]
+body:
+  - type: dropdown
+    id: category
+    attributes: { label: Category, options: [Gameplay, Balancing, Idea] }
+    validations: { required: true }
+  - type: dropdown
+    id: platform
+    attributes: { label: Platform, options: [Windows, Linux, SteamOS / Steam Deck, Android handheld, Android phone] }
+  - type: dropdown
+    id: difficulty
+    attributes: { label: Difficulty, options: [Beginner, Normal, Expert] }
+  - type: textarea
+    id: feedback
+    attributes: { label: Your feedback, description: "What felt great, what felt off? Rounds, prices, events, AI…" }
+    validations: { required: true }

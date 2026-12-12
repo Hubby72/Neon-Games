@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon Games — open-source neon remakes of 80s classics</title>
+<meta name="description" content="Independent, open-source fan remakes inspired by beloved 1980s home-computer and arcade classics — rebuilt for modern PCs, Linux/SteamOS and Android handhelds.">
+<meta name="theme-color" content="#080614">
+<meta property="og:title" content="Neon Games — open-source neon remakes of 80s classics">
+<meta property="og:description" content="Independent, open-source fan remakes inspired by beloved 1980s home-computer and arcade classics — rebuilt for modern PCs, Linux/SteamOS and Android handhelds.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hubby72.github.io/Neon-Games/assets/img/neon-irata/hero.webp">
+<link rel="icon" type="image/png" href="./assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=VT323&display=swap">
+<link rel="stylesheet" href="./assets/css/style.css">
+<script>try{if(localStorage.getItem('ng-crt')==='on')document.documentElement.classList.add('crt')}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="crt-overlay" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="./index.html">NEON <span>GAMES</span></a>
+    <ul class="nav-links">
+      <li><a href="./index.html#games" data-i18n="nav.games">Games</a></li>
+      <li><a href="./neon-irata/">Neon Irata</a></li>
+      <li><a href="./index.html#about" data-i18n="nav.about">About</a></li>
+      <li><a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="pill" id="crt-toggle" type="button" aria-pressed="false" title="CRT scanlines"><span class="lbl">CRT:</span> <span class="state">OFF</span></button>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button><span class="sep"></span><button type="button" data-lang="de" aria-pressed="false">DE</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="stars"></div><div class="sun" aria-hidden="true"></div>
+    <div class="wrap">
+      <span class="eyebrow" data-i18n="hero.eyebrow">Open source · Fan remakes · Since 2026</span>
+      <h1><span class="neon-m">Neon</span> <span class="neon-c">Games</span></h1>
+      <p class="lead" data-i18n="hero.lead">Independent, open-source fan remakes inspired by beloved 1980s home-computer &amp; arcade classics — rebuilt for modern PCs, Linux/SteamOS and Android handhelds, with CRT shaders, full controller support and zero bloat.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./neon-irata/" data-i18n="hero.cta">Explore Neon Irata v1.0 →</a>
+        <a class="btn btn-ghost" href="#games" data-i18n="hero.cta2">All games</a>
+      </div>
+      <div class="chips">
+        <span class="chip">Windows</span><span class="chip">Linux / SteamOS</span><span class="chip">Android</span><span class="chip" data-i18n="chip.ctrl">Controller ready</span><span class="chip" data-i18n="chip.crt">CRT shaders</span><span class="chip">MIT</span>
+      </div>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="games">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-i18n="games.kicker">Games</span>
+        <h2 data-i18n="games.title">The Neon lineup</h2>
+        <p data-i18n="games.sub">Classic gameplay, faithful pacing, new neon paint. One page per game — more coming.</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card game-card glow-c">
+          <a class="thumb" href="./neon-irata/" aria-label="Neon Irata">
+            <img src="./assets/img/neon-irata/01-title.webp" width="960" height="540" alt="Neon Irata v1.0 title screen" data-i18n-alt="games.irata.alt">
+            <span class="status ok" data-i18n="games.irata.status">v1.0 · Released</span>
+          </a>
+          <div class="body">
+            <h3>Neon Irata</h3>
+            <p data-i18n="games.irata.pitch">Fan remake inspired by the 1983 C64 classic M.U.L.E. — grab land, outfit your M.U.L.E.s, survive planetary events and out-trade your friends in real-time auctions. Up to 4 players, one controller each.</p>
+            <div class="badges"><span class="badge">Windows</span><span class="badge">Linux / SteamOS</span><span class="badge">Android</span></div>
+            <a class="btn btn-ghost" href="./neon-irata/" data-i18n="games.irata.cta">Open game page →</a>
+          </div>
+        </article>
+        <article class="card game-card glow-m">
+          <div class="thumb">
+            <div class="vector-teaser" aria-hidden="true">
+              <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
+                <g fill="none" stroke-linejoin="round">
+                  <g stroke="#00f0ff" stroke-width="2.5" style="filter:drop-shadow(0 0 6px #00f0ff)">
+                    <polygon class="rock" points="90,70 130,52 168,72 172,112 140,140 100,132 76,104"/>
+                    <polygon class="rock r2" points="500,230 540,214 580,236 574,276 536,292 504,270"/>
+                    <polygon class="rock" points="520,60 548,52 566,74 552,96 526,94"/>
+                    <polygon class="rock r2" points="160,250 186,240 204,262 190,284 162,280"/>
+                  </g>
+                  <g transform="translate(320 185) rotate(-25)" style="filter:drop-shadow(0 0 8px #9b5cff)">
+                    <polygon points="0,-30 20,24 0,14 -20,24" stroke="#b77bff" stroke-width="3"/>
+                    <polygon class="thrust" points="-9,20 0,42 9,20" stroke="#ff2ec4" stroke-width="2.5"/>
+                  </g>
+                  <g stroke="#ffd166" stroke-width="3" stroke-linecap="round"><line x1="352" y1="128" x2="360" y2="114"/><line x1="384" y1="78" x2="392" y2="64"/></g>
+                </g>
+                <g fill="#fff" opacity=".7"><circle cx="40" cy="300" r="1"/><circle cx="260" cy="40" r="1.2"/><circle cx="430" cy="150" r="1"/><circle cx="610" cy="330" r="1.2"/><circle cx="300" cy="320" r="1"/></g>
+              </svg>
+              <span class="soon">COMING SOON</span>
+            </div>
+            <span class="status dev" data-i18n="games.ast.status">In development · Coming soon</span>
+          </div>
+          <div class="body">
+            <h3>Neon Asteroids</h3>
+            <p data-i18n="games.ast.pitch">Crisp arcade physics, pixel asteroids, purple vector ship — coming next.</p>
+            <div class="badges"><span class="badge">Windows</span><span class="badge">Linux / SteamOS</span><span class="badge">Android</span></div>
+            <span class="btn btn-gold" style="cursor:default" data-i18n="games.ast.cta">Stay tuned</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-i18n="about.kicker">About</span>
+        <h2 data-i18n="about.title">Made with love for the 80s</h2>
+        <p data-i18n="about.sub">Neon Games is a one-person hobby label: classic games that shaped a childhood in front of the C64 and the arcade cabinet, rebuilt so they run beautifully on today's handhelds, Steam Decks and living-room PCs — couch multiplayer first.</p>
+      </div>
+      <div class="grid grid-3" style="margin-bottom:28px">
+        <div class="card feature"><div class="ico">🎮</div><h3 data-i18n="about.f1.t">Controller first</h3><p data-i18n="about.f1.p">Every game is playable with gamepads from the couch — keyboard and touch where it makes sense.</p></div>
+        <div class="card feature"><div class="ico">📺</div><h3 data-i18n="about.f2.t">CRT soul</h3><p data-i18n="about.f2.p">Pixel art, synth soundtracks and switchable CRT shaders — modern resolution, 1984 feeling.</p></div>
+        <div class="card feature"><div class="ico">🐧</div><h3 data-i18n="about.f3.t">Runs everywhere</h3><p data-i18n="about.f3.p">Windows, Linux &amp; SteamOS, and Android handhelds such as the Ayn Thor and Ayn Odin 2 Portal.</p></div>
+      </div>
+      <div class="notice">
+        <div class="ico">⚖️</div>
+        <div>
+          <h3 data-i18n="about.notice.t">Open source &amp; fan-remake notice</h3>
+          <p data-i18n="about.notice.p">All Neon Games are <strong>free, non-commercial, open-source fan remakes</strong> released under the <strong>MIT License</strong>. They were created out of love for classic 80s games and are <strong>not affiliated with, endorsed by or connected to</strong> the original developers, publishers or rights holders. All original names and trademarks belong to their respective owners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="./index.html">NEON <span>GAMES</span></a>
+      <p style="margin-top:10px" data-i18n="footer.line">Built for retro handhelds, SteamOS &amp; desktop.</p>
+    </div>
+    <div class="links">
+      <a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub · Hubby72/Neon-Games</a>
+      <a href="https://github.com/Hubby72/Neon-Games/blob/main/LICENSE" rel="noopener" data-i18n="footer.license">MIT License</a>
+    </div>
+    <p class="tag" style="width:100%" data-i18n="footer.fan">Non-commercial fan project · not affiliated with the original rights holders</p>
+  </div>
+</footer>
+<script src="./assets/js/i18n.js"></script>
+<script src="./assets/js/main.js"></script>
+</body>
+</html>
