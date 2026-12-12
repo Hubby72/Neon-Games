@@ -163,6 +163,13 @@ section{padding:84px 0}
 .dl ol li{margin:3px 0}
 .dl .btn{margin-top:auto;justify-content:center}
 code{font:18px/1 var(--mono);background:rgba(0,240,255,.08);color:var(--cyan);padding:1px 6px;border-radius:5px}
+.steam-art{margin-top:24px;display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:26px;align-items:center;padding:22px}
+.steam-art img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);image-rendering:pixelated}
+.sa-body{display:flex;flex-direction:column;gap:10px}
+.sa-tag{position:static;align-self:flex-start}
+.sa-body .btn{align-self:flex-start;margin-top:6px}
+@media (max-width:760px){.steam-art{grid-template-columns:1fr}}
+
 .releases-link{margin-top:22px;text-align:center;color:var(--muted)}
 
 .faq details{border:1px solid var(--line);border-radius:12px;background:var(--panel);margin-bottom:12px;overflow:hidden}
