@@ -235,3 +235,10 @@ footer .tag{font:700 12px/1 var(--display);letter-spacing:.16em;color:var(--mute
   .btn{padding:13px 18px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* smooth (non-pixel) artwork */
+.smooth img,img.smooth{image-rendering:auto!important}
+.banner.smooth img.bg{image-rendering:auto}
+.lightbox.smooth img{image-rendering:auto}
+
+.nav-links a{white-space:nowrap}
