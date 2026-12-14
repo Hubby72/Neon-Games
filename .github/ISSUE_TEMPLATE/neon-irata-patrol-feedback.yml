@@ -1,0 +1,19 @@
+name: "Neon Irata Patrol · Gameplay / controls feedback"
+description: Share gameplay or controls feedback for Neon Irata Patrol
+title: "[Neon Irata Patrol] Feedback: "
+labels: ["neon-irata-patrol", "feedback"]
+body:
+  - type: dropdown
+    id: category
+    attributes: { label: Category, options: [Gameplay, Controls, Balancing, Idea] }
+    validations: { required: true }
+  - type: dropdown
+    id: platform
+    attributes: { label: Platform, options: [Windows, Linux, SteamOS / Steam Deck, Android handheld, Android phone] }
+  - type: dropdown
+    id: mode
+    attributes: { label: Mode, options: [Classic, Modern] }
+  - type: textarea
+    id: feedback
+    attributes: { label: Your feedback, description: "What felt great, what felt off? Handling, difficulty, bosses, controls…" }
+    validations: { required: true }

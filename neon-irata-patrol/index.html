@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon Irata Patrol v1.0.1 — neon Moon Patrol-style arcade patrol | Neon Games</title>
+<meta name="description" content="Neon Irata Patrol v1.0.1: an open-source neon arcade patrol inspired by Moon Patrol (1982). Classic and Modern mode, 26 sectors A–Z, mothership bosses, touch controls from app start. Free for Windows, Linux/SteamOS and Android.">
+<meta name="theme-color" content="#080614">
+<meta property="og:title" content="Neon Irata Patrol v1.0.1 — neon Moon Patrol-style arcade patrol | Neon Games">
+<meta property="og:description" content="Open-source neon arcade patrol — Classic &amp; Modern mode, 26 sectors, mothership bosses, synthwave soundtrack. Windows, Linux/SteamOS, Android.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hubby72.github.io/Neon-Games/assets/neon-irata-patrol/capsule-wide.webp">
+<link rel="icon" type="image/png" href="../assets/neon-irata-patrol/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=VT323&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{if(localStorage.getItem('ng-crt')==='on')document.documentElement.classList.add('crt')}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="crt-overlay" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="../index.html">NEON <span>GAMES</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#games" data-i18n="nav.games">Games</a></li>
+      <li><a href="../neon-irata/">Neon Irata</a></li>
+      <li><a href="../neon-asteroids/" data-i18n="nav.ast">Neon Asteroids</a></li>
+      <li><a href="../neon-irata-patrol/" aria-current="page">Neon Irata Patrol</a></li>
+      <li><a href="../index.html#about" data-i18n="nav.about">About</a></li>
+      <li><a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="pill" id="crt-toggle" type="button" aria-pressed="false" title="CRT scanlines"><span class="lbl">CRT:</span> <span class="state">OFF</span></button>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button><span class="sep"></span><button type="button" data-lang="de" aria-pressed="false">DE</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="game-hero" style="padding-top:0">
+    <div class="banner smooth">
+      <img class="bg" src="../assets/neon-irata-patrol/hero.webp" alt="" width="1920" height="620" style="image-rendering:auto">
+      <img class="logo-art" src="../assets/neon-irata-patrol/logo.webp" alt="Neon Irata Patrol" width="1200" height="400" style="width:min(520px,80%);height:auto;filter:drop-shadow(0 0 24px rgba(255,46,196,.6))">
+    </div>
+    <div class="wrap intro">
+      <span class="eyebrow" data-i18n="pg.eyebrow">v1.0.1 · Released · MIT</span>
+      <h1>Neon Irata Patrol <span class="ver">v1.0.1</span></h1>
+      <p class="lead" data-i18n="pg.sub">A neon arcade patrol inspired by Moon Patrol (1982) — drive the neon speeder across planet Irata, jump craters, shoot forward and up, and clear sector after sector.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#download" data-i18n="pg.dl">⬇ Download v1.0.1</a>
+        <a class="btn btn-ghost" href="#feedback" data-i18n="g.fb">💬 Give feedback</a>
+      </div>
+      <div class="chips" style="justify-content:center"><span class="chip" data-i18n="ag.chip1">Classic &amp; Modern mode</span><span class="chip" data-i18n="pg.chip2">Gamepad &amp; touch</span><span class="chip">Windows</span><span class="chip">Linux / SteamOS</span><span class="chip">Android</span><span class="chip">EN / DE</span></div>
+    </div>
+  </section>
+
+  <section id="screenshots" style="padding-top:20px">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="s.kicker">Screenshots</span><h2 data-i18n="ps.title">Patrol the Smithore sectors</h2><p data-i18n="ps.sub">Real in-game captures — click any screenshot to enlarge.</p></div>
+      <div class="gallery smooth">
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-patrol/01-title-full.webp" data-index="0"><img src="../assets/neon-irata-patrol/01-title.webp" width="960" height="540" loading="lazy" alt="Title menu" data-i18n-alt="pshot0.t"></button><figcaption><b data-i18n="pshot0.t">Title menu</b><span data-i18n="pshot0.c">Choose Classic or Modern mode, check the power-up legend, highscores and options — here with the touch pad that is active from app start since v1.0.1.</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-patrol/02-story-intro-full.webp" data-index="1"><img src="../assets/neon-irata-patrol/02-story-intro.webp" width="960" height="540" loading="lazy" alt="Story intro" data-i18n-alt="pshot1.t"></button><figcaption><b data-i18n="pshot1.t">Story intro</b><span data-i18n="pshot1.c">Rogue drones and raider UFOs invade the Smithore sectors of planet Irata — a brave Spheroid hops onto its neon speeder. Skippable.</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-patrol/03-classic-full.webp" data-index="2"><img src="../assets/neon-irata-patrol/03-classic.webp" width="960" height="540" loading="lazy" alt="Classic Mode" data-i18n-alt="pshot2.t"></button><figcaption><b data-i18n="pshot2.t">Classic Mode</b><span data-i18n="pshot2.c">True Moon Patrol feel: control your speed, jump over craters and rocks, fire forward and up at the same time. The respawn shield protects you briefly after a lost life.</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-patrol/04-modern-full.webp" data-index="3"><img src="../assets/neon-irata-patrol/04-modern.webp" width="960" height="540" loading="lazy" alt="Modern Mode" data-i18n-alt="pshot3.t"></button><figcaption><b data-i18n="pshot3.t">Modern Mode</b><span data-i18n="pshot3.c">UFOs, neon crystals, power-ups and combos up to x8 — here with Hover Shield and Spread Turret.</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-patrol/05-boss-full.webp" data-index="4"><img src="../assets/neon-irata-patrol/05-boss.webp" width="960" height="540" loading="lazy" alt="Mothership boss" data-i18n-alt="pshot4.t"></button><figcaption><b data-i18n="pshot4.t">Mothership boss</b><span data-i18n="pshot4.c">In Modern mode the Irata raider mothership strikes at the end of every 5th sector — with laser and salvos.</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-patrol/06-touch-full.webp" data-index="5"><img src="../assets/neon-irata-patrol/06-touch.webp" width="960" height="540" loading="lazy" alt="Touch controls" data-i18n-alt="pshot5.t"></button><figcaption><b data-i18n="pshot5.t">Touch controls</b><span data-i18n="pshot5.c">In game: speed on the left, jump and fire on the right — switchable between Digital and Analog in Options.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="history">
+    <div class="wrap history">
+      <div>
+        <div class="section-head" style="margin-bottom:18px"><span class="kicker" data-i18n="h.kicker">The original</span><h2 data-i18n="ph.title">Moon Patrol (1982) — a pioneer of parallax scrolling</h2></div>
+        <div data-i18n="ph.body">
+          <p>In 1982, the Japanese company <strong>Irem</strong> released <strong>Moon Patrol</strong> for arcades — in Japan in June, in North America in August, where <strong>Williams Electronics</strong> distributed it. It was designed by <strong>Takashi Nishiyama</strong>, who later went on to create <em>Kung-Fu Master</em> and the original <em>Street Fighter</em>.</p>
+          <p>The player steers a lunar patrol vehicle — a “moon buggy” — that constantly drives to the right across the scrolling surface of the Moon. Craters, mines and rocks have to be jumped over or shot; one fire button sends a shot forward <em>and</em> one straight up at the same time, to fend off attacking UFOs. The player is a police officer of Luna City assigned to Sector Nine, home of the “toughest thugs in the galaxy”. The game has two courses, each divided into 26 checkpoints labelled A to Z.</p>
+          <p>Technically, Moon Patrol is often credited with introducing full <strong>parallax scrolling</strong>: several background layers — mountains, hills and the lunar surface — scroll at different speeds, creating a sense of depth. Most home ports came from Atari, partly under the <strong>Atarisoft</strong> label, among others for the Atari 2600, Atari 5200, Atari 8-bit computers, Commodore 64, VIC-20, Apple II, IBM PC and TI-99/4A; the MSX version was published by Irem.</p>
+        </div>
+        <blockquote data-i18n="ph.quote">Neon Irata Patrol brings the moon buggy to planet Irata: the classic jump-and-shoot gameplay, painted in synthwave neon.</blockquote>
+      </div>
+      <ul class="facts">
+        <li><span data-i18n="f.year">Released</span><span data-i18n="pf.year.v">1982 (JP: June · NA: August)</span></li>
+        <li><span data-i18n="f.dev">Developer</span><span>Irem</span></li>
+        <li><span data-i18n="f.design">Lead design</span><span>Takashi Nishiyama</span></li>
+        <li><span data-i18n="pf.dist">Distributor NA</span><span>Williams Electronics</span></li>
+        <li><span data-i18n="pf.ports">Home ports</span><span data-i18n="pf.ports.v">Atari 2600 · Atari 5200 · Atari 8-bit · C64 · VIC-20 · Apple II · IBM PC · TI-99/4A · MSX · Atari ST</span></li>
+        <li><span data-i18n="pf.known">Known for</span><span data-i18n="pf.known.v">Parallax scrolling</span></li>
+      </ul>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="n.kicker">What's new</span><h2 data-i18n="pn.title">Feature highlights</h2><p data-i18n="pn.sub">Two ways to patrol the same planet: classic arcade feel, or power-ups, combos and boss fights.</p></div>
+      <div class="grid grid-3">
+        <div class="card feature glow-c"><div class="ico">🕹️</div><h3 data-i18n="pf1.t">Classic Mode &amp; Modern Mode</h3><p data-i18n="pf1.p">Classic: true Moon Patrol feel with relaxed pacing. Modern: faster, with power-ups — Spread, Rapid, Hover Shield, Heavy Plasma — and a combo multiplier up to x8.</p></div>
+        <div class="card feature glow-m"><div class="ico">🌌</div><h3 data-i18n="pf2.t">26 sectors A–Z</h3><p data-i18n="pf2.p">Sectors in courses of five, with checkpoint times, par times and time bonus. After sector Z the patrol continues from A.</p></div>
+        <div class="card feature glow-c"><div class="ico">🛸</div><h3 data-i18n="pf3.t">Mothership bosses</h3><p data-i18n="pf3.p">In Modern mode the Irata raider mothership attacks at the end of every 5th sector.</p></div>
+        <div class="card feature glow-m"><div class="ico">🎮</div><h3 data-i18n="pf4.t">Gamepad &amp; touch</h3><p data-i18n="pf4.p">Gamepad: A shoots, B jumps. Keys and buttons are freely remappable. Touch controls switch between Digital and Analog and are active from app start — in menus, story intro, options and pause (v1.0.1).</p></div>
+        <div class="card feature glow-c"><div class="ico">💜</div><h3 data-i18n="pf5.t">Extra lives &amp; respawn shield</h3><p data-i18n="pf5.p">Extra lives every 12,000 points (Classic) or 46,000 points (Modern), up to 7 lives. After every lost life you are invulnerable for 3 seconds.</p></div>
+        <div class="card feature glow-m"><div class="ico">🎵</div><h3 data-i18n="pf6.t">Neon, CRT &amp; synthwave</h3><p data-i18n="pf6.p">Neon look with switchable CRT shader (Off / Scanlines / Full), a skippable story intro, local Top-10 highscores and its own synthwave soundtrack — optionally replaceable via the <code>music</code> folder.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="d.kicker">Download</span><h2 data-i18n="pd.title">Get Neon Irata Patrol v1.0.1</h2><p data-i18n="d.sub">Free and open source. Pick your platform — all files are hosted on GitHub Releases.</p></div>
+      <div class="grid grid-4">
+        <article class="card dl glow-c">
+          <div class="platform">Windows</div>
+          <div class="file">NeonIrataPatrol-v1.0.1-Windows.zip</div>
+          <div class="size">52.3 MB</div>
+          <ol data-i18n="p.d.win"><li>Unzip into its own folder (keep the .exe and .pck together).</li><li>Run <code>NeonIrataPatrol.exe</code>.</li><li>SmartScreen warning? “More info” → “Run anyway”.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-patrol-v1.0.1/NeonIrataPatrol-v1.0.1-Windows.zip" data-i18n="dl.btn">Download</a>
+        </article>
+        <article class="card dl glow-c">
+          <div class="platform">Android</div>
+          <div class="file">NeonIrataPatrol-v1.0.1-Android-arm64.apk</div>
+          <div class="size">41.6 MB</div>
+          <ol data-i18n="p.d.apk"><li>Copy the APK to your handheld or phone (arm64).</li><li>Allow “Install unknown apps” for your file manager.</li><li>Phones: touch controls (Digital or Analog); handhelds: use the built-in pad.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-patrol-v1.0.1/NeonIrataPatrol-v1.0.1-Android-arm64.apk" data-i18n="dl.btn">Download</a>
+        </article>
+        <article class="card dl glow-c">
+          <div class="platform">Linux / SteamOS</div>
+          <div class="file">NeonIrataPatrol-v1.0.1-Linux.tar.gz</div>
+          <div class="size">43.3 MB</div>
+          <ol data-i18n="p.d.tgz"><li><code>tar xzf NeonIrataPatrol-v1.0.1-Linux.tar.gz</code></li><li>Start <code>./start.sh</code> in the new folder.</li><li>SteamOS: add <code>start.sh</code> as a non-Steam game.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-patrol-v1.0.1/NeonIrataPatrol-v1.0.1-Linux.tar.gz" data-i18n="dl.btn">Download</a>
+        </article>
+        <article class="card dl glow-c">
+          <div class="platform">Debian / Ubuntu / Zorin</div>
+          <div class="file">NeonIrataPatrol-v1.0.1-Linux.deb</div>
+          <div class="size">35.2 MB</div>
+          <ol data-i18n="p.d.deb"><li><code>sudo apt install ./NeonIrataPatrol-v1.0.1-Linux.deb</code></li><li>Launch “Neon Irata Patrol” from your menu or run <code>neon-irata-patrol</code>.</li><li>amd64 only.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-patrol-v1.0.1/NeonIrataPatrol-v1.0.1-Linux.deb" data-i18n="dl.btn">Download</a>
+        </article>
+      </div>
+      <div class="steam-art card glow-m">
+        <img class="smooth" style="image-rendering:auto" src="../assets/neon-irata-patrol/capsule-wide.webp" width="920" height="430" loading="lazy" alt="Neon Irata Patrol Steam artwork: wide capsule 920×430" data-i18n-alt="psa.alt">
+        <div class="sa-body dl">
+          <span class="status dev sa-tag" data-i18n="sa.tag">Optional · Steam / SteamOS / Steam Deck</span>
+          <div class="platform" data-i18n="sa.t">Steam Artwork Pack</div>
+          <div class="file">NeonIrataPatrol-Steam-Artwork.zip</div>
+          <div class="size">3.2 MB</div>
+          <p data-i18n="psa.p">Custom library artwork for Neon Irata Patrol as a non-Steam game: vertical capsule (600×900), wide capsule (920×430), hero banner (1920×620), transparent logo and icon (512×512). Includes an EN/DE README explaining which image goes where.</p>
+          <a class="btn btn-gold" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-patrol-v1.0.1/NeonIrataPatrol-Steam-Artwork.zip" data-i18n="sa.btn">⬇ Download artwork pack</a>
+        </div>
+      </div>
+      <p class="releases-link"><span data-i18n="d.all">Checksums, release notes &amp; all files:</span> <a href="https://github.com/Hubby72/Neon-Games/releases/tag/neon-irata-patrol-v1.0.1" rel="noopener">github.com/Hubby72/Neon-Games/releases/tag/neon-irata-patrol-v1.0.1</a></p>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="faq" class="faq">
+    <div class="wrap" style="max-width:900px">
+      <div class="section-head"><span class="kicker">FAQ</span><h2 data-i18n="q.title">Controllers &amp; platforms</h2></div>
+      <details open><summary data-i18n="pq1.q">How do I play with a controller on Linux / SteamOS?</summary><div class="ans" data-i18n="pq1.a">
+        <p>Native <strong>XInput</strong> controllers (e.g. the GameSir Cyclone 2) work directly on Linux, Zorin OS and SteamOS. On the gamepad, <strong>A shoots</strong> and <strong>B jumps</strong>.</p>
+        <p class="tip">💡 <strong>Tip:</strong> Non-XInput or wired third-party pads that aren't picked up directly on Linux? Add Neon Irata Patrol as a <strong>non-Steam game</strong> and launch it via <strong>Steam (Steam Input)</strong>.</p>
+      </div></details>
+      <details><summary data-i18n="pq2.q">How do I add Neon Irata Patrol to Steam / SteamOS?</summary><div class="ans" data-i18n="pq2.a">
+        <p>Steam → <em>Games</em> → <em>Add a Non-Steam Game</em> → browse to <code>start.sh</code> (tar.gz) or the installed launcher (.deb). On Steam Deck / SteamOS do this once in Desktop Mode, then launch it from Gaming Mode. The optional artwork pack gives it a proper library look.</p>
+      </div></details>
+      <details><summary data-i18n="pq3.q">Does it run on Android handhelds and phones?</summary><div class="ans" data-i18n="pq3.a">
+        <p>Yes — the arm64 APK works with the built-in controls of Android handhelds. On phones the touch controls appear from app start, so menus and the story intro can be operated by touch too. In game you can choose <strong>Digital</strong> (◀ ▶ buttons) or <strong>Analog</strong> (thumb stick for stepless speed) in Options.</p>
+      </div></details>
+      <details><summary data-i18n="aq4.q">Can I remap the controls?</summary><div class="ans" data-i18n="pq4.a">
+        <p>Yes. Open <em>Options → Controls &amp; key bindings</em> to remap keyboard keys and gamepad buttons freely; there is a reset-to-defaults button.</p>
+      </div></details>
+      <details><summary data-i18n="pq5.q">Can I use my own music?</summary><div class="ans" data-i18n="pq5.a">
+        <p>Yes. The music (title, gameplay, boss) is built in. Optionally put your own <code>title</code>, <code>gameplay</code> or <code>boss</code> files (.mp3/.ogg/.wav) into the <code>music</code> folder next to the game — they replace the built-in songs.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="feedback">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="pfb.kicker">Feedback · Neon Irata Patrol</span><h2 data-i18n="pfb.title">Tell us how the patrol drives</h2><p data-i18n="pfb.sub">Feedback on handling, difficulty, boss fights and controls is very welcome. Feedback for each game stays in its own lane.</p></div>
+      <div class="card" style="max-width:720px">
+        <h3 data-i18n="fb.gh.t">Open a GitHub issue</h3>
+        <p data-i18n="pfb.gh.p">Fastest way for detailed reports — pre-labelled for Neon Irata Patrol.</p>
+        <div class="issue-btns">
+          <a class="btn btn-primary" rel="noopener" href="https://github.com/Hubby72/Neon-Games/issues/new?template=neon-irata-patrol-feedback.yml&amp;labels=neon-irata-patrol,feedback&amp;title=%5BNeon%20Irata%20Patrol%5D%20Feedback%3A%20" data-i18n="fb.gh.fb">💡 Gameplay feedback</a>
+          <a class="btn btn-ghost" rel="noopener" href="https://github.com/Hubby72/Neon-Games/issues/new?template=neon-irata-patrol-bug.yml&amp;labels=neon-irata-patrol,bug&amp;title=%5BNeon%20Irata%20Patrol%5D%20Bug%3A%20" data-i18n="fb.gh.bug">🐞 Report a bug</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="license" style="padding-top:20px">
+    <div class="wrap">
+      <div class="notice">
+        <div class="ico">⚖️</div>
+        <div>
+          <h3 data-i18n="l.t">License &amp; disclaimer</h3>
+          <p data-i18n="pl.p">Neon Irata Patrol is released under the <strong>MIT License</strong>. It is a <strong>free, non-commercial fan project</strong> inspired by the 1982 arcade classic Moon Patrol and is not affiliated with or endorsed by Irem, Williams Electronics or any other rights holder. All original names and trademarks belong to their respective owners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="lightbox smooth" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+  <button class="ctrl close" type="button" aria-label="Close">✕</button>
+  <button class="ctrl prev" type="button" aria-label="Previous">‹</button>
+  <img alt="">
+  <div class="cap"></div>
+  <button class="ctrl next" type="button" aria-label="Next">›</button>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="../index.html">NEON <span>GAMES</span></a>
+      <p style="margin-top:10px" data-i18n="footer.line">Built for retro handhelds, SteamOS &amp; desktop.</p>
+    </div>
+    <div class="links">
+      <a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub · Hubby72/Neon-Games</a>
+      <a href="https://github.com/Hubby72/Neon-Games/blob/main/LICENSE" rel="noopener" data-i18n="footer.license">MIT License</a>
+    </div>
+    <p class="tag" style="width:100%" data-i18n="footer.fan">Non-commercial fan project · not affiliated with the original rights holders</p>
+  </div>
+</footer>
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -5,7 +5,7 @@ Live: https://hubby72.github.io/Neon-Games/
 
 - Pure HTML/CSS/vanilla JS, no build step. Served by GitHub Pages from the repo root (branch `main`, folder `/`).
 - Always use **relative paths** (the site lives under `/Neon-Games/`).
-- Games: **Neon Irata** (v1.0) and **Neon Asteroids** (v1.0), one page per game, one GitHub Release per game (`neon-irata-v1.0`, `neon-asteroids-v1.0`).
+- Games: **Neon Irata** (v1.0), **Neon Asteroids** (v1.0.1) and **Neon Irata Patrol** (v1.0.1), one page per game, one GitHub Release per game version (`neon-irata-v1.0`, `neon-asteroids-v1.0`, `neon-asteroids-v1.0.1`, `neon-irata-patrol-v1.0.1`). **Neon Centipede** is announced with a "Coming soon" teaser on the start page.
 - New game: copy `neon-irata/` to `<game>/`, add a card in `index.html`, add DE strings in `assets/js/i18n.js`.
 
 ## Wiring up later

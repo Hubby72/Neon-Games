@@ -1,0 +1,16 @@
+name: "Neon Irata Patrol · Bug report"
+description: Report a bug in Neon Irata Patrol
+title: "[Neon Irata Patrol] Bug: "
+labels: ["neon-irata-patrol", "bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes: { label: Platform, options: [Windows, Linux, SteamOS / Steam Deck, Android handheld, Android phone] }
+    validations: { required: true }
+  - type: input
+    id: controller
+    attributes: { label: Controller / input, placeholder: "e.g. XInput pad, Steam Input, touch, keyboard" }
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: Steps to reproduce, what you expected and what happened instead. }
+    validations: { required: true }
