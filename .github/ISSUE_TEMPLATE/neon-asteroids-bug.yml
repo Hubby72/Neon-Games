@@ -1,6 +1,6 @@
-name: "Neon Asteroids · Bug report"
-description: Report a bug in Neon Asteroids
-title: "[Neon Asteroids] Bug: "
+name: "Neon Irata Space Rocks · Bug report"
+description: Report a bug in Neon Irata Space Rocks (formerly Neon Asteroids)
+title: "[Neon Irata Space Rocks] Bug: "
 labels: ["neon-asteroids", "bug"]
 body:
   - type: dropdown

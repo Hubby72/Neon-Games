@@ -1,6 +1,6 @@
-name: "Neon Asteroids · Gameplay / controls feedback"
-description: Share gameplay or controls feedback for Neon Asteroids
-title: "[Neon Asteroids] Feedback: "
+name: "Neon Irata Space Rocks · Gameplay / controls feedback"
+description: Share gameplay or controls feedback for Neon Irata Space Rocks (formerly Neon Asteroids)
+title: "[Neon Irata Space Rocks] Feedback: "
 labels: ["neon-asteroids", "feedback"]
 body:
   - type: dropdown
