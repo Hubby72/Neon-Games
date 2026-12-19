@@ -1,6 +1,8 @@
 /* Neon Games — EN (default, from HTML) / DE toggle. Persisted in localStorage, overridable via ?lang=de|en */
 (function(){
   var DE = {
+ "nav.overview": "Alle Spiele · Übersicht",
+ "nav.soon": "Demnächst",
  "games.worm.alt": "Neon Irata: Worm Attack v1.0.0 im Spiel",
  "games.worm.status": "v1.0.0 · Veröffentlicht",
  "games.worm.pitch": "Neon-Arcade-Shooter inspiriert vom Trackball-Klassiker von 1981 – schieß die sich teilenden Neon-Würmer im Pilzfeld ab, weiche Spinnen, Flöhen und Skorpionen aus. Classic-Vector- &amp; Modern-HQ-Modus, Ruin-Wall-Wurm-Boss, 4 Schwierigkeitsstufen und Arcade-Highscores.",

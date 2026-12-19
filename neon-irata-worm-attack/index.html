@@ -23,16 +23,24 @@
 <header class="nav">
   <div class="wrap">
     <a class="logo" href="../index.html">NEON <span>GAMES</span></a>
-    <ul class="nav-links">
-      <li><a href="../index.html#games" data-i18n="nav.games">Games</a></li>
-      <li><a href="../neon-irata/">Neon Irata</a></li>
-      <li><a href="../neon-asteroids/" data-i18n="nav.ast">Neon Irata Space Rocks</a></li>
-      <li><a href="../neon-irata-patrol/">Neon Irata Patrol</a></li>
-      <li><a href="../neon-irata-worm-attack/" aria-current="page">Worm Attack</a></li>
+    <ul class="nav-links" id="nav-links">
+      <li class="nav-dd">
+        <button class="nav-dd-btn is-active" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav-games-menu"><span data-i18n="nav.games">Games</span> <span class="caret" aria-hidden="true">▾</span></button>
+        <ul class="nav-dd-menu" id="nav-games-menu" role="menu">
+          <li><a role="menuitem" href="../index.html#games" data-i18n="nav.overview">All games · Overview</a></li>
+          <li class="sep" role="separator"></li>
+          <li><a role="menuitem" href="../neon-irata/">Neon Irata</a></li>
+          <li><a role="menuitem" href="../neon-asteroids/" data-i18n="nav.ast">Neon Irata Space Rocks</a></li>
+          <li><a role="menuitem" href="../neon-irata-patrol/">Neon Irata Patrol</a></li>
+          <li><a role="menuitem" href="../neon-irata-worm-attack/" aria-current="page">Neon Irata: Worm Attack</a></li>
+          <li><a role="menuitem" href="../index.html#games" class="soon-item">Neon Poker <span class="soon-pill" data-i18n="nav.soon">Coming soon</span></a></li>
+        </ul>
+      </li>
       <li><a href="../index.html#tools" data-i18n="nav.tools">Tools &amp; Launchers</a></li>
       <li><a href="../index.html#about" data-i18n="nav.about">About</a></li>
       <li><a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub</a></li>
     </ul>
+    <button class="nav-burger" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Menu">☰</button>
     <div class="nav-tools">
       <button class="pill" id="crt-toggle" type="button" aria-pressed="false" title="CRT scanlines"><span class="lbl">CRT:</span> <span class="state">OFF</span></button>
       <div class="lang" role="group" aria-label="Language">

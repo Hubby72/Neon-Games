@@ -64,3 +64,16 @@
     });
   }
 })();
+
+/* Games dropdown + burger */
+(function(){
+  var dd=document.querySelector('.nav-dd'); if(!dd) return;
+  var btn=dd.querySelector('.nav-dd-btn'), links=document.getElementById('nav-links'), burger=document.querySelector('.nav-burger');
+  function set(o){ dd.classList.toggle('open',o); btn.setAttribute('aria-expanded',String(o)); }
+  btn.addEventListener('click',function(e){ e.stopPropagation(); set(!dd.classList.contains('open')); });
+  document.addEventListener('click',function(e){ if(!dd.contains(e.target)) set(false); if(burger&&links&&!links.contains(e.target)&&!burger.contains(e.target)){links.classList.remove('open');burger.setAttribute('aria-expanded','false');} });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ if(dd.classList.contains('open')){set(false);btn.focus();} if(links) links.classList.remove('open'); if(burger) burger.setAttribute('aria-expanded','false'); } });
+  dd.addEventListener('focusout',function(e){ if(!dd.contains(e.relatedTarget)) set(false); });
+  if(burger&&links) burger.addEventListener('click',function(e){ e.stopPropagation(); var o=!links.classList.contains('open'); links.classList.toggle('open',o); burger.setAttribute('aria-expanded',String(o)); });
+  links&&links.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ set(false); links.classList.remove('open'); if(burger) burger.setAttribute('aria-expanded','false'); }); });
+})();
