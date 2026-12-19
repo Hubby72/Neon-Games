@@ -5,7 +5,7 @@ Live: https://hubby72.github.io/Neon-Games/
 
 - Pure HTML/CSS/vanilla JS, no build step. Served by GitHub Pages from the repo root (branch `main`, folder `/`).
 - Always use **relative paths** (the site lives under `/Neon-Games/`).
-- Games: **Neon Irata** (v1.0), **Neon Irata Space Rocks** (v1.1.0, formerly Neon Asteroids), **Neon Irata Patrol** (v1.0.1) and **Neon Irata: Worm Attack** (v1.0.0), plus a **Neon Poker** coming-soon teaser, one page per game, one GitHub Release per game version (`neon-irata-v1.0`, `neon-asteroids-v1.0`, `neon-asteroids-v1.0.1`, `neon-irata-space-rocks-v1.1.0`, `neon-irata-worm-attack-v1.0.0`, `neon-irata-patrol-v1.0.1`). **Neon Irata Worm Attack** (inspired by Centipede) is announced with a "Coming soon" teaser on the start page.
+- Games: **Neon Irata** (v1.0), **Neon Irata Space Rocks** (v1.1.0, formerly Neon Asteroids), **Neon Irata Patrol** (v1.0.1) and **Neon Irata: Worm Attack** (v1.0.0), plus a **Neon Poker** coming-soon teaser, one page per game, one GitHub Release per game version (`neon-irata-v1.0`, `neon-asteroids-v1.0`, `neon-asteroids-v1.0.1`, `neon-irata-space-rocks-v1.1.0`, `neon-irata-worm-attack-v1.0.0`, `neon-irata-patrol-v1.0.1`).
 - New game: copy `neon-irata/` to `<game>/`, add a card in `index.html`, add DE strings in `assets/js/i18n.js`.
 
 ## Wiring up later
