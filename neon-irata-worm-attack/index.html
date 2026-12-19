@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon Irata: Worm Attack v1.0.0 — neon arcade shooter | Neon Games</title>
+<meta name="description" content="Neon Irata: Worm Attack v1.0.0: an open-source neon arcade shooter inspired by the 1981 trackball classic. Classic Vector &amp; Modern HQ mode, Ruin-Wall Worm Boss, 4 difficulty tiers. Free for Windows, Linux/SteamOS and Android.">
+<meta name="theme-color" content="#080614">
+<meta property="og:title" content="Neon Irata: Worm Attack v1.0.0 — neon arcade shooter | Neon Games">
+<meta property="og:description" content="Open-source neon arcade shooter — Classic &amp; Modern mode, Ruin-Wall Worm Boss, arcade high scores, synthwave soundtrack. Windows, Linux/SteamOS, Android.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hubby72.github.io/Neon-Games/assets/neon-irata-worm-attack/capsule-wide.webp">
+<link rel="icon" type="image/png" href="../assets/neon-irata-worm-attack/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=VT323&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{if(localStorage.getItem('ng-crt')==='on')document.documentElement.classList.add('crt')}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="crt-overlay" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="../index.html">NEON <span>GAMES</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#games" data-i18n="nav.games">Games</a></li>
+      <li><a href="../neon-irata/">Neon Irata</a></li>
+      <li><a href="../neon-asteroids/" data-i18n="nav.ast">Neon Irata Space Rocks</a></li>
+      <li><a href="../neon-irata-patrol/">Neon Irata Patrol</a></li>
+      <li><a href="../neon-irata-worm-attack/" aria-current="page">Worm Attack</a></li>
+      <li><a href="../index.html#tools" data-i18n="nav.tools">Tools &amp; Launchers</a></li>
+      <li><a href="../index.html#about" data-i18n="nav.about">About</a></li>
+      <li><a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="pill" id="crt-toggle" type="button" aria-pressed="false" title="CRT scanlines"><span class="lbl">CRT:</span> <span class="state">OFF</span></button>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button><span class="sep"></span><button type="button" data-lang="de" aria-pressed="false">DE</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="game-hero" style="padding-top:0">
+    <div class="banner smooth">
+      <img class="bg" src="../assets/neon-irata-worm-attack/hero.webp" alt="" width="1920" height="620" style="image-rendering:auto">
+      <img class="logo-art" src="../assets/neon-irata-worm-attack/logo.webp" alt="Neon Irata: Worm Attack" width="1200" height="400" style="width:min(560px,82%);height:auto;filter:drop-shadow(0 0 24px rgba(255,46,196,.6))">
+    </div>
+    <div class="wrap intro">
+      <span class="eyebrow" data-i18n="wg.eyebrow">v1.0.0 · Released · MIT</span>
+      <h1>Neon Irata: Worm Attack <span class="ver">v1.0.0</span></h1>
+      <p class="lead" data-i18n="wg.sub">A neon arcade shooter inspired by the 1981 trackball classic — blast the segmented neon worms winding down through the mushroom field, dodge spiders, fleas and scorpions, and take on the giant Ruin-Wall Worm Boss.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#download" data-i18n="wg.dl">⬇ Download v1.0.0</a>
+        <a class="btn btn-ghost" href="#feedback" data-i18n="g.fb">💬 Give feedback</a>
+      </div>
+      <div class="chips" style="justify-content:center"><span class="chip" data-i18n="ag.chip1">Classic &amp; Modern mode</span><span class="chip" data-i18n="wg.chip2">Mouse, gamepad &amp; touch</span><span class="chip">Windows</span><span class="chip">Linux / SteamOS</span><span class="chip">Android</span></div>
+    </div>
+  </section>
+
+  <section id="screenshots" style="padding-top:20px">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="s.kicker">Screenshots</span><h2 data-i18n="ws.title">Defend the neon valley</h2><p data-i18n="ws.sub">Real in-game captures — click any screenshot to enlarge.</p></div>
+      <div class="gallery smooth">
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-worm-attack/01-title-full.webp" data-index="0"><img src="../assets/neon-irata-worm-attack/01-title.webp" width="960" height="540" loading="lazy" alt="Title menu" data-i18n-alt="wshot0.t"></button><figcaption><b data-i18n="wshot0.t">Title menu</b><span data-i18n="wshot0.c">Title menu with the four difficulty tiers</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-worm-attack/02-intro-logo-full.webp" data-index="1"><img src="../assets/neon-irata-worm-attack/02-intro-logo.webp" width="960" height="540" loading="lazy" alt="Neon logo" data-i18n-alt="wshot1.t"></button><figcaption><b data-i18n="wshot1.t">Neon logo</b><span data-i18n="wshot1.c">The glowing Neon Irata logo waits for Start</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-worm-attack/03-modern-full.webp" data-index="2"><img src="../assets/neon-irata-worm-attack/03-modern.webp" width="960" height="540" loading="lazy" alt="Modern Mode" data-i18n-alt="wshot2.t"></button><figcaption><b data-i18n="wshot2.t">Modern Mode</b><span data-i18n="wshot2.c">Modern Mode: HQ pixel art and backlit bezels</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-worm-attack/04-classic-full.webp" data-index="3"><img src="../assets/neon-irata-worm-attack/04-classic.webp" width="960" height="540" loading="lazy" alt="Classic Vector Mode" data-i18n-alt="wshot3.t"></button><figcaption><b data-i18n="wshot3.t">Classic Vector Mode</b><span data-i18n="wshot3.c">Classic Vector Mode: arcade-authentic look</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-worm-attack/05-boss-full.webp" data-index="4"><img src="../assets/neon-irata-worm-attack/05-boss.webp" width="960" height="540" loading="lazy" alt="Ruin-Wall Worm Boss" data-i18n-alt="wshot4.t"></button><figcaption><b data-i18n="wshot4.t">Ruin-Wall Worm Boss</b><span data-i18n="wshot4.c">The Ruin-Wall Worm Boss behind its cracked wall</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-worm-attack/06-items-enemies-full.webp" data-index="5"><img src="../assets/neon-irata-worm-attack/06-items-enemies.webp" width="960" height="540" loading="lazy" alt="Items, weapons & enemies" data-i18n-alt="wshot5.t"></button><figcaption><b data-i18n="wshot5.t">Items, weapons &amp; enemies</b><span data-i18n="wshot5.c">Illustrated items, weapons &amp; enemies screen</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-worm-attack/07-highscores-full.webp" data-index="6"><img src="../assets/neon-irata-worm-attack/07-highscores.webp" width="960" height="540" loading="lazy" alt="High scores" data-i18n-alt="wshot6.t"></button><figcaption><b data-i18n="wshot6.t">High scores</b><span data-i18n="wshot6.c">Top-10 high scores with stage and difficulty</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="history">
+    <div class="wrap history">
+      <div>
+        <div class="section-head" style="margin-bottom:18px"><span class="kicker" data-i18n="h.kicker">The original</span><h2 data-i18n="wh.title">Centipede (1981) — an arcade icon co-created by Dona Bailey</h2></div>
+        <div data-i18n="wh.body">
+          <p>In 1981, <strong>Atari</strong> released <strong>Centipede</strong> for arcades. It was designed by <strong>Dona Bailey</strong> and <strong>Ed Logg</strong> — and Dona Bailey, one of very few women programming arcade games at the time, made it one of the first major arcade hits co-created by a woman. Its colourful look and fast, readable action drew a broader audience into the arcades than most shooters of its day.</p>
+          <p>The player defends the bottom of the screen with a small shooter, steered by a smooth <strong>trackball</strong>. From the top, a <strong>segmented centipede</strong> winds down through a <strong>mushroom field</strong>, turning at every mushroom; shoot a body segment and it splits into two independent creatures, leaving a new mushroom behind. A bouncing <strong>spider</strong> harasses the player zone, a <strong>flea</strong> drops straight down planting mushrooms, and a <strong>scorpion</strong> poisons the mushrooms it crosses so the centipede plunges straight down.</p>
+          <p>Centipede became one of Atari's best-selling arcade games and was ported to many home systems. Its trackball vertical-shooter formula — and the 1982 follow-up Millipede — still influence arcade shooters today.</p>
+        </div>
+        <blockquote data-i18n="wh.quote">Neon Irata: Worm Attack is our tribute: the mushroom field, the splitting worm and the frantic player zone — repainted in synthwave neon on planet Irata, with Modern power-ups and a Ruin-Wall Worm Boss.</blockquote>
+      </div>
+      <ul class="facts">
+        <li><span data-i18n="f.year">Released</span><span>1981</span></li>
+        <li><span data-i18n="f.dev">Developer</span><span>Atari, Inc.</span></li>
+        <li><span data-i18n="f.design">Lead design</span><span>Dona Bailey · Ed Logg</span></li>
+        <li><span data-i18n="wf.ctrl">Controls</span><span data-i18n="wf.ctrl.v">Trackball + fire button</span></li>
+        <li><span data-i18n="pf.ports">Home ports</span><span>Atari 2600 · Atari 5200 · Atari 8-bit · ColecoVision · Intellivision · VIC-20 · C64 · Apple II · IBM PC · TI-99/4A</span></li>
+        <li><span data-i18n="pf.known">Known for</span><span data-i18n="wf.known.v">Trackball vertical shooter, mushroom field</span></li>
+      </ul>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="n.kicker">What's new</span><h2 data-i18n="pn.title">Feature highlights</h2><p data-i18n="wn.sub">Two ways to clear the same mushroom field: authentic vector arcade, or HQ pixel art with power-ups and boss fights.</p></div>
+      <div class="grid grid-3">
+        <div class="card feature glow-c"><div class="ico">🕹️</div><h3 data-i18n="wf1.t">Classic Vector &amp; Modern HQ</h3><p data-i18n="wf1.p">Classic Vector Mode with crisp arcade-authentic visuals, or Modern Mode with Neo-Geo-style HQ pixel art and power-ups: Spread, Laser, Rapid, Shield and EMP.</p></div>
+        <div class="card feature glow-m"><div class="ico">🐛</div><h3 data-i18n="wf2.t">Ruin-Wall Worm Boss</h3><p data-i18n="wf2.p">Every 10 stages in Modern Mode the giant boss glides behind a cracked ruin wall, rains telegraphed rubble and spawns mini-worms. Aim for its glowing eyes and cyan core!</p></div>
+        <div class="card feature glow-c"><div class="ico">📈</div><h3 data-i18n="wf3.t">4 difficulty tiers</h3><p data-i18n="wf3.p">Easy, Normal, Hard and Extreme — with continuous late-stage scaling: worms, spiders, fleas, scorpions and bosses keep getting tougher from stage 10 to 50 and beyond.</p></div>
+        <div class="card feature glow-m"><div class="ico">🖱️</div><h3 data-i18n="wf4.t">1:1 mouse, pad &amp; touch</h3><p data-i18n="wf4.p">Ultra-precise 1:1 mouse control, tuned controller / handheld support with Normal / Fast / Turbo speed, and touch controls on Android.</p></div>
+        <div class="card feature glow-c"><div class="ico">🏆</div><h3 data-i18n="wf5.t">Arcade high scores</h3><p data-i18n="wf5.p">Old-school 3-letter initials entry and Top-10 tables for Classic and Modern — with stage and colour-coded difficulty for every entry.</p></div>
+        <div class="card feature glow-m"><div class="ico">✨</div><h3 data-i18n="wf6.t">Neon bezels &amp; synthwave</h3><p data-i18n="wf6.p">Pinball-style backlit arcade bezels with a breathing glow, the glowing Neon Irata logo, an illustrated items &amp; enemies screen, CRT scanlines and a synthwave soundtrack.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="d.kicker">Download</span><h2 data-i18n="wd.title">Get Neon Irata: Worm Attack v1.0.0</h2><p data-i18n="d.sub">Free and open source. Pick your platform — all files are hosted on GitHub Releases.</p></div>
+      <div class="grid grid-3">
+        <article class="card dl glow-c">
+          <div class="platform">Windows</div>
+          <div class="file">NeonIrataWormAttack-v1.0.0-Windows.zip</div>
+          <div class="size">58.4 MB</div>
+          <ol data-i18n="w.d.win"><li>Unzip into its own folder (keep the .exe and .pck together).</li><li>Run <code>NeonIrataWormAttack.exe</code>.</li><li>SmartScreen warning? “More info” → “Run anyway”.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-worm-attack-v1.0.0/NeonIrataWormAttack-v1.0.0-Windows.zip" data-i18n="dl.btn">Download</a>
+        </article>
+        <article class="card dl glow-c">
+          <div class="platform">Android</div>
+          <div class="file">NeonIrataWormAttack-v1.0.0-Android.apk</div>
+          <div class="size">47.5 MB</div>
+          <ol data-i18n="w.d.apk"><li>Copy the APK to your handheld or phone (arm64).</li><li>Allow “Install unknown apps” for your file manager.</li><li>Phones: touch controls; handhelds: use the built-in pad.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-worm-attack-v1.0.0/NeonIrataWormAttack-v1.0.0-Android.apk" data-i18n="dl.btn">Download</a>
+        </article>
+        <article class="card dl glow-c">
+          <div class="platform">Linux / SteamOS</div>
+          <div class="file">NeonIrataWormAttack-v1.0.0-Linux.tar.gz</div>
+          <div class="size">49.1 MB</div>
+          <ol data-i18n="w.d.tgz"><li><code>tar xzf NeonIrataWormAttack-v1.0.0-Linux.tar.gz</code></li><li>Start <code>./start.sh</code> in the new folder.</li><li>SteamOS: add <code>start.sh</code> as a non-Steam game.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-worm-attack-v1.0.0/NeonIrataWormAttack-v1.0.0-Linux.tar.gz" data-i18n="dl.btn">Download</a>
+        </article>
+      </div>
+      <div class="steam-art card glow-m">
+        <img class="smooth" style="image-rendering:auto" src="../assets/neon-irata-worm-attack/capsule-wide.webp" width="920" height="430" loading="lazy" alt="Neon Irata: Worm Attack Steam artwork: wide capsule 920×430" data-i18n-alt="wsa.alt">
+        <div class="sa-body dl">
+          <span class="status dev sa-tag" data-i18n="sa.tag">Optional · Steam / SteamOS / Steam Deck</span>
+          <div class="platform" data-i18n="sa.t">Steam Artwork Pack</div>
+          <div class="file">NeonIrataWormAttack-Steam-Artwork.zip</div>
+          <div class="size">4.0 MB</div>
+          <p data-i18n="wsa.p">Custom library artwork for Neon Irata: Worm Attack as a non-Steam game: vertical capsule (600×900), wide capsule (920×430), hero banner (1920×620), transparent logo and icon (512×512). Includes an EN/DE README explaining which image goes where.</p>
+          <a class="btn btn-gold" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-worm-attack-v1.0.0/NeonIrataWormAttack-Steam-Artwork.zip" data-i18n="sa.btn">⬇ Download artwork pack</a>
+        </div>
+      </div>
+      <p class="releases-link"><span data-i18n="d.all">Checksums, release notes &amp; all files:</span> <a href="https://github.com/Hubby72/Neon-Games/releases/tag/neon-irata-worm-attack-v1.0.0" rel="noopener">github.com/Hubby72/Neon-Games/releases/tag/neon-irata-worm-attack-v1.0.0</a></p>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="faq" class="faq">
+    <div class="wrap" style="max-width:900px">
+      <div class="section-head"><span class="kicker">FAQ</span><h2 data-i18n="q.title">Controllers &amp; platforms</h2></div>
+      <details open><summary data-i18n="wq1.q">Mouse or controller — what feels best?</summary><div class="ans" data-i18n="wq1.a">
+        <p>Both! On desktop the <strong>mouse</strong> moves your shooter 1:1, as close to the original trackball as it gets. With a <strong>gamepad</strong> or handheld, pick <strong>Normal / Fast / Turbo</strong> speed under Options.</p>
+        <p class="tip">💡 <strong>Tip:</strong> Non-XInput or wired third-party pads that aren't picked up directly on Linux? Add the game as a <strong>non-Steam game</strong> and launch it via <strong>Steam (Steam Input)</strong>.</p>
+      </div></details>
+      <details><summary data-i18n="wq2.q">How do I add it to Steam / SteamOS?</summary><div class="ans" data-i18n="wq2.a">
+        <p>Steam → <em>Games</em> → <em>Add a Non-Steam Game</em> → browse to <code>start.sh</code> (tar.gz). On Steam Deck / SteamOS do this once in Desktop Mode, then launch it from Gaming Mode. The optional artwork pack gives it a proper library look.</p>
+      </div></details>
+      <details><summary data-i18n="wq3.q">Does it run on Android handhelds and phones?</summary><div class="ans" data-i18n="wq3.a">
+        <p>Yes — the arm64 APK works with the built-in controls of Android handhelds, and on phones you can play by touch.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="feedback">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="wfb.kicker">Feedback · Neon Irata: Worm Attack</span><h2 data-i18n="wfb.title">Tell us how the worms behave</h2><p data-i18n="wfb.sub">Feedback, ideas and bug reports are very welcome.</p></div>
+      <div class="card" style="max-width:720px">
+        <h3 data-i18n="fb.gh.t">Open a GitHub issue</h3>
+        <p data-i18n="wfb.gh.p">Fastest way for detailed reports — pre-labelled for Neon Irata: Worm Attack.</p>
+        <div class="issue-btns">
+          <a class="btn btn-primary" rel="noopener" href="https://github.com/Hubby72/Neon-Games/issues/new?labels=neon-irata-worm-attack,feedback&amp;title=%5BNeon%20Irata%20Worm%20Attack%5D%20Feedback%3A%20" data-i18n="fb.gh.fb">💡 Gameplay feedback</a>
+          <a class="btn btn-ghost" rel="noopener" href="https://github.com/Hubby72/Neon-Games/issues/new?labels=neon-irata-worm-attack,bug&amp;title=%5BNeon%20Irata%20Worm%20Attack%5D%20Bug%3A%20" data-i18n="fb.gh.bug">🐞 Report a bug</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="license" style="padding-top:20px">
+    <div class="wrap">
+      <div class="notice">
+        <div class="ico">⚖️</div>
+        <div>
+          <h3 data-i18n="l.t">License &amp; disclaimer</h3>
+          <p data-i18n="wl.p">Neon Irata: Worm Attack is released under the <strong>MIT License</strong>. It is a <strong>free, non-commercial fan project</strong> inspired by a 1981 arcade classic and is not affiliated with or endorsed by Atari or any other rights holder. All original names and trademarks belong to their respective owners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="lightbox smooth" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+  <button class="ctrl close" type="button" aria-label="Close">✕</button>
+  <button class="ctrl prev" type="button" aria-label="Previous">‹</button>
+  <img alt="">
+  <div class="cap"></div>
+  <button class="ctrl next" type="button" aria-label="Next">›</button>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="../index.html">NEON <span>GAMES</span></a>
+      <p style="margin-top:10px" data-i18n="footer.line">Built for retro handhelds, SteamOS &amp; desktop.</p>
+    </div>
+    <div class="links">
+      <a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub · Hubby72/Neon-Games</a>
+      <a href="https://github.com/Hubby72/Neon-Games/blob/main/LICENSE" rel="noopener" data-i18n="footer.license">MIT License</a>
+    </div>
+    <p class="tag" style="width:100%" data-i18n="footer.fan">Non-commercial fan project · not affiliated with the original rights holders</p>
+  </div>
+</footer>
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

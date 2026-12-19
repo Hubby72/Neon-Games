@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Neon Poker coming soon">
+<defs>
+<radialGradient id="bg" cx="50%" cy="60%" r="75%"><stop offset="0" stop-color="#1c0a3a"/><stop offset=".6" stop-color="#0a0518"/><stop offset="1" stop-color="#040208"/></radialGradient>
+<radialGradient id="felt" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#0d4a3e"/><stop offset="1" stop-color="#05201c"/></radialGradient>
+<filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="g2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="960" height="540" fill="url(#bg)"/>
+<g stroke="#ff2ec4" stroke-opacity=".18" stroke-width="1">
+<path d="M0 430 H960 M0 470 H960 M0 510 H960"/><path d="M480 400 L60 540 M480 400 L280 540 M480 400 L680 540 M480 400 L900 540"/>
+</g>
+<ellipse cx="480" cy="430" rx="420" ry="88" fill="url(#felt)" stroke="#00f0ff" stroke-width="3" filter="url(#g2)"/>
+<g transform="translate(480 345)" filter="url(#g2)">
+<g transform="rotate(-24) translate(-55 -150)"><rect width="110" height="160" rx="12" fill="#0b0716" stroke="#00f0ff" stroke-width="4"/><text x="16" y="38" font-family="Arial Black,Arial" font-weight="900" font-size="30" fill="#00f0ff">A</text><text x="55" y="105" text-anchor="middle" font-size="54" fill="#00f0ff">♠</text></g>
+<g transform="rotate(-8) translate(-55 -160)"><rect width="110" height="160" rx="12" fill="#0b0716" stroke="#ff2ec4" stroke-width="4"/><text x="16" y="38" font-family="Arial Black,Arial" font-weight="900" font-size="30" fill="#ff2ec4">K</text><text x="55" y="105" text-anchor="middle" font-size="54" fill="#ff2ec4">♥</text></g>
+<g transform="rotate(8) translate(-55 -160)"><rect width="110" height="160" rx="12" fill="#0b0716" stroke="#ffd166" stroke-width="4"/><text x="16" y="38" font-family="Arial Black,Arial" font-weight="900" font-size="30" fill="#ffd166">Q</text><text x="55" y="105" text-anchor="middle" font-size="54" fill="#ffd166">♦</text></g>
+<g transform="rotate(24) translate(-55 -150)"><rect width="110" height="160" rx="12" fill="#0b0716" stroke="#39ff88" stroke-width="4"/><text x="16" y="38" font-family="Arial Black,Arial" font-weight="900" font-size="30" fill="#39ff88">J</text><text x="55" y="105" text-anchor="middle" font-size="54" fill="#39ff88">♣</text></g>
+</g>
+<g filter="url(#g2)"><circle cx="250" cy="440" r="26" fill="#0b0716" stroke="#ff2ec4" stroke-width="5" stroke-dasharray="8 6"/><circle cx="710" cy="440" r="26" fill="#0b0716" stroke="#00f0ff" stroke-width="5" stroke-dasharray="8 6"/><circle cx="690" cy="470" r="22" fill="#0b0716" stroke="#ffd166" stroke-width="5" stroke-dasharray="7 5"/></g>
+<text x="480" y="92" text-anchor="middle" font-family="Orbitron,Arial Black,Arial" font-weight="900" font-size="78" letter-spacing="6" fill="#fff" stroke="#ff2ec4" stroke-width="3" filter="url(#g)">NEON POKER</text>
+<text x="480" y="138" text-anchor="middle" font-family="Orbitron,Arial,sans-serif" font-weight="700" font-size="24" letter-spacing="10" fill="#00f0ff" filter="url(#g2)">COMING SOON</text>
+</svg>
