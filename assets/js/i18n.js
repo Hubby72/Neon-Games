@@ -85,7 +85,7 @@
  "tools.nrl.dl": "&#11015; NRL v0.7.3 Beta herunterladen (ZIP, 6,6 MB)",
  "tools.nrl.note": "<code>NRL-v0.7.3-beta.zip</code> &middot; 6,6 MB &middot; APK + README + LICENSE",
  "tools.nmp.alt": "Vorschau der Oberfläche von Neon Music Player",
- "tools.nmp.status": "v0.1.8",
+ "tools.nmp.status": "v0.1.9",
  "tools.nmp.pitch": "Ein schlanker Musik-Player im Neon-Design für Jellyfin (inkl. Quick Connect), lokale Musikbibliotheken und Online-Radio &ndash; für Desktop, Handhelds &amp; Android TV.",
  "tools.nmp.h1": "<strong>Windows &amp; Linux:</strong> Jellyfin (Quick Connect), lokale Ordner &amp; SMB-Freigaben, Online-Radio (ICY-Metadaten) &amp; Echtzeit-Visualizer",
  "tools.nmp.h2": "<strong>Android Smartphone &amp; Handheld:</strong> Jellyfin (Quick Connect), lokale Android-Ordner (Musik, Downloads, SD-Karte &ndash; ohne SMB) &amp; Online-Radio",
@@ -96,7 +96,7 @@
  "tools.nmp.dl_win": "&#11015; Windows (ZIP, 3,3 MB)",
  "tools.nmp.dl_lin": "&#11015; Linux (tar.gz, 3,3 MB)",
  "tools.nmp.dl_apk": "&#11015; Android / TV (APK, 7,6 MB)",
- "tools.nmp.note": "v0.1.8 &middot; Universal-APK (<code>arm64</code> + <code>armv7</code>) &middot; Fertige Downloads + LICENSE + Hinweise",
+ "tools.nmp.note": "v0.1.9 &middot; DE/EN-Oberfläche &middot; Universal-APK (<code>arm64</code> + <code>armv7</code>) &middot; Fertige Downloads + LICENSE + Hinweise",
  "nav.about": "Über uns",
  "footer.line": "Gebaut für Retro-Handhelds, SteamOS &amp; Desktop.",
  "footer.license": "MIT-Lizenz",
@@ -348,54 +348,3 @@
  "af4.t": "4 Notfall-Fähigkeiten",
  "af4.p": "Wähle deinen Panikknopf vor dem Start: Teleport, Schild, EMP – oder lass mit Zufall das Schicksal entscheiden.",
  "af5.t": "Story, Shader &amp; Synthwave",
- "af5.p": "Ein überspringbares Wurmloch-Story-Intro, CRT-Shader, lokale Top-10-Highscore-Liste und ein eingebetteter Synthwave-Soundtrack.",
- "af6.t": "Läuft überall",
- "af6.p": "Nativ unter Windows, Linux/SteamOS und auf Android-Handhelds und Smartphones – ohne Launcher, ohne Konto, ohne Ballast.",
- "a.d.win": "<li>In einen eigenen Ordner entpacken (.exe und .pck zusammen lassen).</li><li><code>NeonIrataSpaceRocks.exe</code> starten.</li><li>SmartScreen-Warnung? „Weitere Informationen“ → „Trotzdem ausführen“.</li>",
- "a.d.apk": "<li>APK auf Handheld oder Smartphone kopieren (arm64); lässt sich über v1.0.1 installieren.</li><li>„Unbekannte Apps installieren“ für den Dateimanager erlauben.</li><li>Smartphones: analoge Dual-Stick-Touchsteuerung; Handhelds: eingebautes Pad nutzen.</li>",
- "asa.alt": "Steam-Grafiken von Neon Asteroids (alter Name): Wide Capsule 920×430",
- "asa.p": "Eigene Bibliotheksgrafiken (aus v1.0.1, noch mit dem alten Namen <em>Neon Asteroids</em>) für das Spiel als Nicht-Steam-Eintrag: Hochformat-Capsule (600×900), Wide Capsule (920×430), Hero-Banner (1920×620), transparentes Logo und Icon (512×512). Mit EN/DE-README, die erklärt, welches Bild wohin gehört.",
- "aq1.q": "Wie spiele ich unter Linux / SteamOS mit Controller?",
- "aq1.a": "<p>Native <strong>XInput</strong>-Controller (z. B. der GameSir Cyclone 2) funktionieren unter Linux, Zorin OS und SteamOS direkt. Im Twin-Stick-Modus bewegst du dich mit dem linken und zielst mit dem rechten Stick.</p><p class=\"tip\">💡 <strong>Tipp:</strong> Nicht-XInput- oder kabelgebundene Fremd-Pads werden unter Linux nicht direkt erkannt? Neon Irata Space Rocks als <strong>Nicht-Steam-Spiel</strong> hinzufügen und über <strong>Steam (Steam Input)</strong> starten.</p>",
- "aq2.q": "Wie füge ich Neon Irata Space Rocks zu Steam / SteamOS hinzu?",
- "aq2.a": "<p>Steam → <em>Spiele</em> → <em>Ein Nicht-Steam-Spiel hinzufügen</em> → <code>start.sh</code> (tar.gz) bzw. den installierten Starter (.deb) auswählen. Auf Steam Deck / SteamOS einmal im Desktop-Modus erledigen, danach im Gaming-Modus starten. Das optionale Grafikpaket gibt ihm einen ordentlichen Bibliotheks-Look.</p>",
- "aq3.q": "Läuft es auf Android-Handhelds und Smartphones?",
- "aq3.a": "<p>Ja – die arm64-APK funktioniert mit den eingebauten Controls von Android-Handhelds und bietet auf Smartphones voll analoge 360°-Dual-Stick-Touchsteuerung.</p>",
- "aq4.q": "Kann ich die Steuerung neu belegen?",
- "aq4.a": "<p>Ja. Unter <em>Optionen → Steuerung</em> lassen sich Tastaturtasten und Gamepad-Buttons frei belegen, auch L3/R3; es gibt einen Zurücksetzen-Button.</p>",
- "afb.kicker": "Feedback · Neon Irata Space Rocks",
- "afb.title": "Sag uns, wie es fliegt",
- "afb.sub": "Feedback zu Handling, Schwierigkeit, Bosskämpfen und Steuerung ist sehr willkommen. Feedback bleibt pro Spiel sauber getrennt.",
- "afb.gh.p": "Der schnellste Weg für ausführliche Berichte – bereits für Neon Irata Space Rocks (ehemals Neon Asteroids) markiert.",
- "al.p": "Neon Irata Space Rocks (ehemals Neon Asteroids) steht unter der <strong>MIT-Lizenz</strong>. Es ist ein <strong>kostenloses, nicht-kommerzielles Fan-Projekt</strong>, inspiriert vom Arcade-Klassiker von 1979, und steht in keiner Verbindung zu Atari oder anderen Rechteinhabern und wird von diesen nicht unterstützt. Alle Originalnamen und Marken gehören ihren jeweiligen Inhabern."
-};
-  var EN_JS = {"js.msgReq":"Please write a short message.","js.sending":"Sending…","js.ok":"Thanks! Your feedback has arrived.","js.err":"Sending failed — please use the GitHub button.","js.gh":"A pre-filled GitHub issue was opened in a new tab.","js.crt":"CRT scanlines","js.close":"Close","js.prev":"Previous","js.next":"Next"};
-  var KEY = 'ng-lang', cache = new WeakMap(), current = 'en';
-  function remember(el, type){ var m = cache.get(el) || {}; if(!(type in m)){ m[type] = type==='html' ? el.innerHTML : el.getAttribute(type); cache.set(el, m);} return m[type]; }
-  function apply(lang){
-    current = lang === 'de' ? 'de' : 'en';
-    document.documentElement.lang = current;
-    document.querySelectorAll('[data-i18n]').forEach(function(el){
-      var en = remember(el,'html'), k = el.getAttribute('data-i18n');
-      el.innerHTML = (current==='de' && DE[k]) ? DE[k] : en;
-    });
-    [['data-i18n-alt','alt'],['data-i18n-placeholder','placeholder']].forEach(function(p){
-      document.querySelectorAll('['+p[0]+']').forEach(function(el){
-        var en = remember(el,p[1]), k = el.getAttribute(p[0]);
-        el.setAttribute(p[1], (current==='de' && DE[k]) ? DE[k].replace(/<[^>]+>/g,'') : en);
-      });
-    });
-    document.querySelectorAll('.lang [data-lang]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-lang')===current)); });
-    try{ localStorage.setItem(KEY, current); }catch(e){}
-    document.dispatchEvent(new CustomEvent('ng:lang', {detail:current}));
-  }
-  window.NG_I18N = { t:function(k){ return current==='de' ? (DE[k]||EN_JS[k]||k) : (EN_JS[k]||k); }, lang:function(){return current;}, set:apply };
-  var q = new URLSearchParams(location.search).get('lang'), stored = null;
-  try{ stored = localStorage.getItem(KEY); }catch(e){}
-  var initial = (q==='de'||q==='en') ? q : (stored || 'en');
-  function init(){
-    document.querySelectorAll('.lang [data-lang]').forEach(function(b){ b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); }); });
-    apply(initial);
-  }
-  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', init); else init();
-})();
