@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon Poker v1.0.0 — Five Card Draw &amp; Texas Hold'em on Planet Irata · Neon Games</title>
+<meta name="description" content="Play Five Card Draw and Texas Hold'em against 8 animated Neon Irata characters — with Character Creator v0.3, custom opponent import, 11-track jukebox and EN/DE support.">
+<meta name="theme-color" content="#080614">
+<meta property="og:title" content="Neon Poker v1.0.0 — Neon Games">
+<meta property="og:description" content="Five Card Draw and Texas Hold'em on planet Irata, inspired by C64 Artworx Strip Poker — with 8 animated Irata characters, Character Creator v0.3 and jukebox.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hubby72.github.io/Neon-Games/assets/neon-poker/hero.webp">
+<link rel="icon" type="image/png" href="../assets/neon-poker/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=VT323&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{if(localStorage.getItem('ng-crt')==='on')document.documentElement.classList.add('crt')}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="crt-overlay" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="../index.html">NEON <span>GAMES</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li class="nav-dd">
+        <button class="nav-dd-btn active" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav-games-menu"><span data-i18n="nav.games">Games</span> <span class="caret" aria-hidden="true">▾</span></button>
+        <ul class="nav-dd-menu" id="nav-games-menu" role="menu">
+          <li><a role="menuitem" href="../index.html#games" data-i18n="nav.overview">All games · Overview</a></li>
+          <li class="sep" role="separator"></li>
+          <li><a role="menuitem" href="../neon-irata/">Neon Irata</a></li>
+          <li><a role="menuitem" href="../neon-asteroids/" data-i18n="nav.ast">Neon Irata Space Rocks</a></li>
+          <li><a role="menuitem" href="../neon-irata-patrol/">Neon Irata Patrol</a></li>
+          <li><a role="menuitem" href="../neon-irata-worm-attack/">Neon Irata: Worm Attack</a></li>
+          <li><a role="menuitem" href="../neon-irata-deep-rescue/">Neon Irata: Deep Rescue</a></li>
+          <li><a role="menuitem" href="./" class="active">Neon Poker</a></li>
+          <li><a role="menuitem" href="../index.html#games" class="soon-item">Die Sage von Elyrion <span class="soon-pill" data-i18n="nav.soon">Coming soon</span></a></li>
+        </ul>
+      </li>
+      <li><a href="../index.html#tools" data-i18n="nav.tools">Tools &amp; Launchers</a></li>
+      <li><a href="../index.html#about" data-i18n="nav.about">About</a></li>
+      <li><a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub</a></li>
+    </ul>
+    <button class="nav-burger" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Menu">☰</button>
+    <div class="nav-tools">
+      <button class="pill" id="crt-toggle" type="button" aria-pressed="false" title="CRT scanlines"><span class="lbl">CRT:</span> <span class="state">OFF</span></button>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button><span class="sep"></span><button type="button" data-lang="de" aria-pressed="false">DE</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="game-hero" style="padding-top:0">
+    <div class="banner smooth">
+      <img class="bg" src="../assets/neon-poker/hero.webp" alt="" width="1920" height="620" style="image-rendering:auto">
+      <img class="logo-art" src="../assets/neon-poker/logo.webp" alt="Neon Poker" width="1200" height="400" style="width:min(560px,82%);height:auto;filter:drop-shadow(0 0 24px rgba(0,240,255,.55))">
+    </div>
+    <div class="wrap intro">
+      <span class="eyebrow" data-i18n="pkg.eyebrow">v1.0.0 · Released · MIT</span>
+      <h1>Neon Poker <span class="ver">v1.0.0</span></h1>
+      <p class="lead" data-i18n="pkg.sub">Poker night on planet Irata: play Five Card Draw and Texas Hold'em solo or at tables with up to 3 opponents against 8 animated Neon Irata characters — with Character Creator v0.3, custom opponent import and an 11-track synthwave jukebox.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#download" data-i18n="pkg.dl">⬇ Download v1.0.0</a>
+        <a class="btn btn-ghost" href="#creator" data-i18n="pkg.creator">🎨 Character Creator v0.3</a>
+        <a class="btn btn-ghost" href="#feedback" data-i18n="g.fb">💬 Give feedback</a>
+      </div>
+      <div class="chips" style="justify-content:center"><span class="chip" data-i18n="pkg.chip1">Five Card Draw &amp; Texas Hold'em</span><span class="chip" data-i18n="pkg.chip2">Character Creator v0.3</span><span class="chip" data-i18n="pkg.chip3">Jukebox · 11+ songs</span><span class="chip">Windows</span><span class="chip">Linux / SteamOS</span><span class="chip">Android</span></div>
+    </div>
+  </section>
+
+  <section id="screenshots" style="padding-top:20px">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="s.kicker">Screenshots</span><h2 data-i18n="pks.title">Poker night on Planet Irata</h2><p data-i18n="pks.sub">Real in-game captures from v1.0.0 — click any screenshot to enlarge.</p></div>
+      <div class="gallery smooth">
+        <figure class="shot"><button type="button" data-full="../assets/neon-poker/01-logo-full.webp" data-index="0"><img src="../assets/neon-poker/01-logo.webp" width="960" height="540" loading="lazy" alt="Neon Poker logo" data-i18n-alt="pkshot0.t"></button><figcaption><b data-i18n="pkshot0.t">Neon logo</b><span data-i18n="pkshot0.c">The glowing Neon Poker logo waits for Start</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-poker/02-char-select-full.webp" data-index="1"><img src="../assets/neon-poker/02-char-select.webp" width="960" height="540" loading="lazy" alt="Character selection" data-i18n-alt="pkshot1.t"></button><figcaption><b data-i18n="pkshot1.t">Character selection</b><span data-i18n="pkshot1.c">Choose 1 to 3 opponents from 8 animated Irata characters</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-poker/03-5card-draw-full.webp" data-index="2"><img src="../assets/neon-poker/03-5card-draw.webp" width="960" height="540" loading="lazy" alt="Five Card Draw" data-i18n-alt="pkshot2.t"></button><figcaption><b data-i18n="pkshot2.t">Five Card Draw</b><span data-i18n="pkshot2.c">Classic 1-on-1 Five Card Draw against Spheroid</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-poker/04-texas-holdem-full.webp" data-index="3"><img src="../assets/neon-poker/04-texas-holdem.webp" width="960" height="540" loading="lazy" alt="Texas Hold'em table" data-i18n-alt="pkshot3.t"></button><figcaption><b data-i18n="pkshot3.t">Texas Hold'em table</b><span data-i18n="pkshot3.c">Multi-opponent table with up to 3 animated opponents</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-poker/05-jukebox-full.webp" data-index="4"><img src="../assets/neon-poker/05-jukebox.webp" width="960" height="540" loading="lazy" alt="Integrated Jukebox" data-i18n-alt="pkshot4.t"></button><figcaption><b data-i18n="pkshot4.t">Integrated Jukebox</b><span data-i18n="pkshot4.c">11 built-in synthwave tracks plus your own songs</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="history">
+    <div class="wrap history">
+      <div>
+        <div class="section-head" style="margin-bottom:18px"><span class="kicker" data-i18n="h.kicker">The original</span><h2 data-i18n="pkh.title">Inspired by C64 Artworx Strip Poker</h2></div>
+        <div data-i18n="pkh.body">
+          <p>The basic idea of Neon Poker goes back to the C64 game <strong>"Artworx Strip Poker"</strong> (<em>"Strip Poker: A Sizzling Game of Chance"</em>) by <strong>Artworx Software</strong>: a game of Five Card Draw against a computer opponent, where every lost round takes the opponent one stage further. Opponents were chosen before the game, and more opponents could be added with extra data disks.</p>
+          <p><strong>Neon Poker</strong> takes up this basic idea and moves it into the neon world of planet Irata. The strip-poker principle becomes a game of nerves and reactions: the 8 built-in Neon Irata characters — <strong>Bonzoid, Flapper, Gollumer, Humanoid, Leggite, Mechtron, Packer and Spheroid</strong> — are animated and show over several stages how they cope with the course of the game, from a confident start to the big finale.</p>
+          <p>On top of that come <strong>Texas Hold'em</strong>, tables with up to 3 opponents, the <strong>Character Creator</strong> for your own opponents (just like the data disks of old, without rebuilding the game) and a <strong>jukebox</strong> with its own soundtrack.</p>
+        </div>
+        <blockquote data-i18n="pkh.quote">Neon Poker is our tribute to that classic C64 formula — reimagined as a neon game of nerves and reactions on planet Irata, expandable with your own characters and your own music.</blockquote>
+      </div>
+      <ul class="facts">
+        <li><span data-i18n="f.year">Released</span><span>1982–1984 (C64)</span></li>
+        <li><span data-i18n="f.dev">Developer</span><span>Artworx Software</span></li>
+        <li><span data-i18n="pkf.var">Original game</span><span>Five Card Draw (1-on-1)</span></li>
+        <li><span data-i18n="pkf.exp">Expansion</span><span data-i18n="pkf.exp.v">Extra opponent data disks</span></li>
+        <li><span data-i18n="pf.known">Known for</span><span data-i18n="pkf.known.v">Selectable opponents, multi-stage reactions</span></li>
+      </ul>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="n.kicker">What's new</span><h2 data-i18n="pn.title">Feature highlights</h2><p data-i18n="pkn.sub">Two poker variants, 8 animated Irata characters, your own opponents and your own music.</p></div>
+      <div class="grid grid-3">
+        <div class="card feature glow-c"><div class="ico">🃏</div><h3 data-i18n="pkf1.t">Two poker variants</h3><p data-i18n="pkf1.p">Play <strong>Five Card Draw</strong> and <strong>Texas Hold'em</strong> — solo against 1 opponent or at tables with 2 or 3 opponents at once.</p></div>
+        <div class="card feature glow-m"><div class="ico">👽</div><h3 data-i18n="pkf2.t">8 animated Irata characters</h3><p data-i18n="pkf2.p">Bonzoid, Flapper, Gollumer, Humanoid, Leggite, Mechtron, Packer and Spheroid — each with multi-stage animations, play style and their own lines.</p></div>
+        <div class="card feature glow-c"><div class="ico">🎨</div><h3 data-i18n="pkf3.t">Character Creator v0.3</h3><p data-i18n="pkf3.p">Build your own opponents with images, optional videos, play style, traits and bilingual lines in German and English.</p></div>
+        <div class="card feature glow-m"><div class="ico">📂</div><h3 data-i18n="pkf4.t">Custom character import</h3><p data-i18n="pkf4.p">Simply copy custom opponent folders into the <code>opponents</code> folder next to the game — no rebuild needed.</p></div>
+        <div class="card feature glow-c"><div class="ico">🎵</div><h3 data-i18n="pkf5.t">Jukebox · 11+ songs</h3><p data-i18n="pkf5.p">Integrated jukebox with 11 built-in synthwave songs — plus drop your own <code>.ogg</code>, <code>.mp3</code> or <code>.wav</code> tracks into the music folder.</p></div>
+        <div class="card feature glow-m"><div class="ico">🎮</div><h3 data-i18n="pkf6.t">Beginner-friendly &amp; multi-input</h3><p data-i18n="pkf6.p">Built-in rules, hand rankings and optional beginner helper in Texas Hold'em. Bilingual EN/DE with gamepad, mouse, keyboard and touch controls.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="d.kicker">Download</span><h2 data-i18n="pkd.title">Get Neon Poker v1.0.0</h2><p data-i18n="d.sub">Free and open source. Pick your platform — all files are hosted on GitHub Releases.</p></div>
+      <div class="grid grid-3">
+        <article class="card dl glow-c">
+          <div class="platform">Windows</div>
+          <div class="file">NeonPoker-v1.0.0-Windows.zip</div>
+          <div class="size">870.9 MB</div>
+          <ol data-i18n="pk.d.win"><li>Unzip into its own folder (keep the .exe and .pck together).</li><li>Run <code>NeonPoker.exe</code>.</li><li>SmartScreen warning? “More info” → “Run anyway”.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-poker-v1.0.0/NeonPoker-v1.0.0-Windows.zip" data-i18n="dl.btn">Download</a>
+        </article>
+        <article class="card dl glow-c">
+          <div class="platform">Android</div>
+          <div class="file">NeonPoker-v1.0.0-Android.apk</div>
+          <div class="size">860.4 MB</div>
+          <ol data-i18n="pk.d.apk"><li>Copy the APK to your handheld or phone (arm64).</li><li>Allow “Install unknown apps” for your file manager.</li><li>Works with touch and built-in handheld controllers.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-poker-v1.0.0/NeonPoker-v1.0.0-Android.apk" data-i18n="dl.btn">Download</a>
+        </article>
+        <article class="card dl glow-c">
+          <div class="platform">Linux / SteamOS</div>
+          <div class="file">NeonPoker-v1.0.0-Linux.tar.gz</div>
+          <div class="size">861.2 MB</div>
+          <ol data-i18n="pk.d.tgz"><li><code>tar xzf NeonPoker-v1.0.0-Linux.tar.gz</code></li><li>Start <code>./start.sh</code> in the new folder.</li><li>SteamOS: add <code>start.sh</code> as a non-Steam game.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-poker-v1.0.0/NeonPoker-v1.0.0-Linux.tar.gz" data-i18n="dl.btn">Download</a>
+        </article>
+      </div>
+
+      <div id="creator" style="margin-top:42px">
+        <div class="section-head" style="margin-bottom:20px">
+          <span class="kicker" data-i18n="pkc.kicker">Companion tool · v0.3</span>
+          <h3 data-i18n="pkc.title" style="font-size:clamp(20px,2.4vw,26px);margin:6px 0">Neon Poker Character Creator v0.3</h3>
+          <p data-i18n="pkc.sub">Create and export your own Neon Poker opponents with images, optional videos, play style, traits and EN/DE dialogue — then drop the exported folder into the game's <code>opponents</code> directory.</p>
+        </div>
+        <div class="grid grid-2">
+          <article class="card dl glow-m">
+            <div class="platform">Windows · Character Creator</div>
+            <div class="file">NeonPokerCharacterCreator-v0.3-Windows.zip</div>
+            <div class="size">36.4 MB</div>
+            <ol data-i18n="pkc.d.win"><li>Unzip into its own folder and start <code>NeonPokerCharacterCreator.exe</code>.</li><li>Create your opponent and export the folder.</li><li>Copy the exported folder into Neon Poker's <code>opponents</code> folder.</li></ol>
+            <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-poker-v1.0.0/NeonPokerCharacterCreator-v0.3-Windows.zip" data-i18n="dl.btn">Download</a>
+          </article>
+          <article class="card dl glow-m">
+            <div class="platform">Linux · Character Creator</div>
+            <div class="file">NeonPokerCharacterCreator-v0.3-Linux.tar.gz</div>
+            <div class="size">27.1 MB</div>
+            <ol data-i18n="pkc.d.tgz"><li><code>tar xzf NeonPokerCharacterCreator-v0.3-Linux.tar.gz</code></li><li>Start the included executable / launcher in the extracted folder.</li><li>Copy exported opponent folders into Neon Poker's <code>opponents</code> folder.</li></ol>
+            <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-poker-v1.0.0/NeonPokerCharacterCreator-v0.3-Linux.tar.gz" data-i18n="dl.btn">Download</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="steam-art card glow-m">
+        <img class="smooth" style="image-rendering:auto" src="../assets/neon-poker/capsule-wide.webp" width="920" height="430" loading="lazy" alt="Neon Poker Steam artwork: wide capsule 920×430" data-i18n-alt="pksa.alt">
+        <div class="sa-body dl">
+          <span class="status dev sa-tag" data-i18n="sa.tag">Optional · Steam / SteamOS / Steam Deck</span>
+          <div class="platform" data-i18n="sa.t">Steam Artwork Pack</div>
+          <div class="file">NeonPoker-v1.0.0-Steam-Artwork.zip</div>
+          <div class="size">4.5 MB</div>
+          <p data-i18n="pksa.p">Custom library artwork for Neon Poker as a non-Steam game: vertical capsule (600×900), wide capsule (920×430), hero banner (1920×620), transparent logo and icon (512×512). Includes an EN/DE README explaining which image goes where.</p>
+          <a class="btn btn-gold" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-poker-v1.0.0/NeonPoker-v1.0.0-Steam-Artwork.zip" data-i18n="sa.btn">⬇ Download artwork pack</a>
+        </div>
+      </div>
+      <p class="releases-link"><span data-i18n="d.all">Checksums, release notes &amp; all files:</span> <a href="https://github.com/Hubby72/Neon-Games/releases/tag/neon-poker-v1.0.0" rel="noopener">github.com/Hubby72/Neon-Games/releases/tag/neon-poker-v1.0.0</a></p>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="faq" class="faq">
+    <div class="wrap" style="max-width:900px">
+      <div class="section-head"><span class="kicker">FAQ</span><h2 data-i18n="pkq.title">Custom opponents, music &amp; platforms</h2></div>
+      <details open><summary data-i18n="pkq1.q">How do I add my own characters?</summary><div class="ans" data-i18n="pkq1.a">
+        <p>Create an opponent folder with the <strong>Character Creator v0.3</strong> (or by hand following the included README) and place it inside an <code>opponents</code> folder next to the game executable. Neon Poker detects custom opponents automatically on start — no rebuild required.</p>
+      </div></details>
+      <details><summary data-i18n="pkq2.q">How do I play my own music in the jukebox?</summary><div class="ans" data-i18n="pkq2.a">
+        <p>Neon Poker ships with <strong>11 built-in synthwave tracks</strong>. You can add your own <code>.ogg</code>, <code>.mp3</code> or <code>.wav</code> files as described in the README and pick them directly in the in-game jukebox.</p>
+      </div></details>
+      <details><summary data-i18n="pkq3.q">Why are the downloads ~860 MB?</summary><div class="ans" data-i18n="pkq3.a">
+        <p>All 8 built-in Neon Irata characters come with full multi-stage animations, plus the 11-track soundtrack — everything is self-contained and runs completely offline.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="feedback">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="pkfb.kicker">Feedback · Neon Poker</span><h2 data-i18n="pkfb.title">How are the cards falling?</h2><p data-i18n="pkfb.sub">Feedback, ideas and bug reports are very welcome.</p></div>
+      <div class="card" style="max-width:720px">
+        <h3 data-i18n="fb.gh.t">Open a GitHub issue</h3>
+        <p data-i18n="fb.gh.p">Found a bug, have a feature idea or want to share feedback? Open an issue on GitHub.</p>
+        <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/issues/new" rel="noopener" data-i18n="fb.gh.btn">Open GitHub issue →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="license" style="padding-top:20px">
+    <div class="wrap">
+      <div class="notice">
+        <div class="ico">⚖️</div>
+        <div>
+          <h3 data-i18n="l.t">License &amp; disclaimer</h3>
+          <p data-i18n="pkl.p">Neon Poker and the Neon Poker Character Creator are released under the <strong>MIT License</strong>. This is a <strong>free, non-commercial fan project</strong> inspired by C64 Artworx Strip Poker and is not affiliated with or endorsed by Artworx or any other rights holder. All original names and trademarks belong to their respective owners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="lightbox smooth" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+  <button class="ctrl close" type="button" aria-label="Close">✕</button>
+  <button class="ctrl prev" type="button" aria-label="Previous">‹</button>
+  <img alt="">
+  <div class="cap"></div>
+  <button class="ctrl next" type="button" aria-label="Next">›</button>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="../index.html">NEON <span>GAMES</span></a>
+      <p style="margin-top:10px" data-i18n="footer.line">Built for retro handhelds, SteamOS &amp; desktop.</p>
+    </div>
+    <div class="links">
+      <a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub · Hubby72/Neon-Games</a>
+      <a href="https://github.com/Hubby72/Neon-Games/blob/main/LICENSE" rel="noopener" data-i18n="footer.license">MIT License</a>
+    </div>
+    <p class="tag" style="width:100%" data-i18n="footer.fan">Non-commercial fan project · not affiliated with the original rights holders</p>
+  </div>
+</footer>
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

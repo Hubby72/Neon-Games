@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon Irata: Deep Rescue v1.0.0 — Cavern Rescue inspired by H.E.R.O. (1984) · Neon Games</title>
+<meta name="description" content="Descend into glowing lava caverns as Mechtron with rotor pack, visor laser and dynamite to rescue trapped Humanoids — Classic &amp; Modern Mode, 20 shafts, Windows, Linux/SteamOS &amp; Android.">
+<meta name="theme-color" content="#080614">
+<meta property="og:title" content="Neon Irata: Deep Rescue v1.0.0 — Neon Games">
+<meta property="og:description" content="Neon cavern-rescue action inspired by Activision's 1984 classic H.E.R.O. — rebuilt for Windows, Linux/SteamOS and Android.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hubby72.github.io/Neon-Games/assets/neon-irata-deep-rescue/hero.webp">
+<link rel="icon" type="image/png" href="../assets/neon-irata-deep-rescue/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=VT323&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{if(localStorage.getItem('ng-crt')==='on')document.documentElement.classList.add('crt')}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="crt-overlay" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="../index.html">NEON <span>GAMES</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li class="nav-dd">
+        <button class="nav-dd-btn active" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav-games-menu"><span data-i18n="nav.games">Games</span> <span class="caret" aria-hidden="true">▾</span></button>
+        <ul class="nav-dd-menu" id="nav-games-menu" role="menu">
+          <li><a role="menuitem" href="../index.html#games" data-i18n="nav.overview">All games · Overview</a></li>
+          <li class="sep" role="separator"></li>
+          <li><a role="menuitem" href="../neon-irata/">Neon Irata</a></li>
+          <li><a role="menuitem" href="../neon-asteroids/" data-i18n="nav.ast">Neon Irata Space Rocks</a></li>
+          <li><a role="menuitem" href="../neon-irata-patrol/">Neon Irata Patrol</a></li>
+          <li><a role="menuitem" href="../neon-irata-worm-attack/">Neon Irata: Worm Attack</a></li>
+          <li><a role="menuitem" href="./" class="active">Neon Irata: Deep Rescue</a></li>
+          <li><a role="menuitem" href="../neon-poker/">Neon Poker</a></li>
+          <li><a role="menuitem" href="../index.html#games" class="soon-item">Die Sage von Elyrion <span class="soon-pill" data-i18n="nav.soon">Coming soon</span></a></li>
+        </ul>
+      </li>
+      <li><a href="../index.html#tools" data-i18n="nav.tools">Tools &amp; Launchers</a></li>
+      <li><a href="../index.html#about" data-i18n="nav.about">About</a></li>
+      <li><a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub</a></li>
+    </ul>
+    <button class="nav-burger" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Menu">☰</button>
+    <div class="nav-tools">
+      <button class="pill" id="crt-toggle" type="button" aria-pressed="false" title="CRT scanlines"><span class="lbl">CRT:</span> <span class="state">OFF</span></button>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button><span class="sep"></span><button type="button" data-lang="de" aria-pressed="false">DE</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="game-hero" style="padding-top:0">
+    <div class="banner smooth">
+      <img class="bg" src="../assets/neon-irata-deep-rescue/hero.webp" alt="" width="1920" height="620" style="image-rendering:auto">
+      <img class="logo-art" src="../assets/neon-irata-deep-rescue/logo.webp" alt="Neon Irata: Deep Rescue" width="1280" height="420" style="width:min(560px,82%);height:auto;filter:drop-shadow(0 0 24px rgba(255,46,196,.6))">
+    </div>
+    <div class="wrap intro">
+      <span class="eyebrow" data-i18n="drg.eyebrow">v1.0.0 · Released · MIT</span>
+      <h1>Neon Irata: Deep Rescue <span class="ver">v1.0.0</span></h1>
+      <p class="lead" data-i18n="drg.sub">A neon cavern-rescue action game inspired by Activision's 1984 classic H.E.R.O. — descend into glowing volcanic shafts as Mechtron with rotor pack, visor laser and dynamite, blast rock walls, dodge magma and cave creatures, and rescue the trapped Humanoids.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#download" data-i18n="drg.dl">⬇ Download v1.0.0</a>
+        <a class="btn btn-ghost" href="#feedback" data-i18n="g.fb">💬 Give feedback</a>
+      </div>
+      <div class="chips" style="justify-content:center"><span class="chip" data-i18n="ag.chip1">Classic &amp; Modern mode</span><span class="chip" data-i18n="drg.chip2">20 volcanic shafts</span><span class="chip">Windows</span><span class="chip">Linux / SteamOS</span><span class="chip">Android</span></div>
+    </div>
+  </section>
+
+  <section id="screenshots" style="padding-top:20px">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="s.kicker">Screenshots</span><h2 data-i18n="drs.title">Into the caverns of Planet Irata</h2><p data-i18n="drs.sub">Real in-game captures from v1.0.0 — click any screenshot to enlarge.</p></div>
+      <div class="gallery smooth">
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-deep-rescue/01-splash-full.webp" data-index="0"><img src="../assets/neon-irata-deep-rescue/01-splash.webp" width="960" height="540" loading="lazy" alt="Neon logo" data-i18n-alt="drshot0.t"></button><figcaption><b data-i18n="drshot0.t">Neon logo</b><span data-i18n="drshot0.c">The glowing Neon Irata: Deep Rescue logo waits for Start</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-deep-rescue/02-title-full.webp" data-index="1"><img src="../assets/neon-irata-deep-rescue/02-title.webp" width="960" height="540" loading="lazy" alt="Title menu" data-i18n-alt="drshot1.t"></button><figcaption><b data-i18n="drshot1.t">Title menu</b><span data-i18n="drshot1.c">Key art with Mechtron, Classic &amp; Modern Mode selection</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-deep-rescue/03-modern-laser-full.webp" data-index="2"><img src="../assets/neon-irata-deep-rescue/03-modern-laser.webp" width="960" height="540" loading="lazy" alt="Modern Mode laser action" data-i18n-alt="drshot2.t"></button><figcaption><b data-i18n="drshot2.t">Modern Mode · Visor laser</b><span data-i18n="drshot2.c">New Mechtron sprite, glowing rock tiles and visor laser in action</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-deep-rescue/04-modern-cavern-full.webp" data-index="3"><img src="../assets/neon-irata-deep-rescue/04-modern-cavern.webp" width="960" height="540" loading="lazy" alt="Modern Mode shaft" data-i18n-alt="drshot3.t"></button><figcaption><b data-i18n="drshot3.t">Modern Mode · Deep shaft</b><span data-i18n="drshot3.c">Navigate lava caverns, dark shafts and dynamite walls</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-deep-rescue/05-classic-full.webp" data-index="4"><img src="../assets/neon-irata-deep-rescue/05-classic.webp" width="960" height="540" loading="lazy" alt="Classic Mode" data-i18n-alt="drshot4.t"></button><figcaption><b data-i18n="drshot4.t">Classic Mode</b><span data-i18n="drshot4.c">Crisp retro look inspired by the 1984 original</span></figcaption></figure>
+        <figure class="shot"><button type="button" data-full="../assets/neon-irata-deep-rescue/06-highscores-full.webp" data-index="5"><img src="../assets/neon-irata-deep-rescue/06-highscores.webp" width="960" height="540" loading="lazy" alt="High scores" data-i18n-alt="drshot5.t"></button><figcaption><b data-i18n="drshot5.t">High scores</b><span data-i18n="drshot5.c">Arcade high-score table with 3-letter initials</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="history">
+    <div class="wrap history">
+      <div>
+        <div class="section-head" style="margin-bottom:18px"><span class="kicker" data-i18n="h.kicker">The original</span><h2 data-i18n="drh.title">H.E.R.O. (1984) — Activision's legendary cavern rescue</h2></div>
+        <div data-i18n="drh.body">
+          <p>In 1984, <strong>Activision</strong> released <strong>H.E.R.O.</strong> (<em>Helicopter Emergency Rescue Operation</em>), designed by <strong>John Van Ryzin</strong> originally for the Atari 2600 and soon ported to the Commodore 64, Atari 8-bit, ColecoVision, Apple II, MSX and more. It became one of the most acclaimed action-exploration games of the 8-bit era.</p>
+          <p>As <strong>Roderick Hero</strong>, players descended into volcanic mine shafts equipped with a <strong>backpack propeller</strong>, a <strong>helmet laser</strong> and a limited supply of <strong>dynamite</strong> to rescue trapped miners before their power ran out. Every shaft mixed careful hovering, blasting through rock barriers, avoiding lethal magma walls, fending off spiders, bats and snakes, and navigating pitch-black rooms when lanterns went out.</p>
+          <p><strong>Neon Irata: Deep Rescue</strong> brings that timeless rescue loop to planet Irata: you pilot <strong>Mechtron</strong> deep below the surface to save trapped Humanoids — with faithful Classic Mode visuals or the brand-new Modern Mode with detailed rock &amp; lava tiles, dynamic lighting and synthwave atmosphere.</p>
+        </div>
+        <blockquote data-i18n="drh.quote">Neon Irata: Deep Rescue is our tribute to John Van Ryzin's 1984 classic — rotor pack, visor laser, dynamite and racing the power gauge, rebuilt in glowing neon for modern PCs, SteamOS and Android handhelds.</blockquote>
+      </div>
+      <ul class="facts">
+        <li><span data-i18n="f.year">Released</span><span>1984</span></li>
+        <li><span data-i18n="f.dev">Developer</span><span>Activision</span></li>
+        <li><span data-i18n="f.design">Lead design</span><span>John Van Ryzin</span></li>
+        <li><span data-i18n="drf.full">Full title</span><span>Helicopter Emergency Rescue Operation</span></li>
+        <li><span data-i18n="pf.ports">Home ports</span><span>Atari 2600 · C64 · Atari 5200 / 8-bit · ColecoVision · Apple II · MSX · SG-1000 · ZX Spectrum</span></li>
+        <li><span data-i18n="pf.known">Known for</span><span data-i18n="drf.known.v">Propeller pack, laser, dynamite &amp; miner rescue</span></li>
+      </ul>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="n.kicker">What's new</span><h2 data-i18n="pn.title">Feature highlights</h2><p data-i18n="drn.sub">Faithful H.E.R.O. pacing in two visual styles — Classic retro or brand-new Modern HQ neon.</p></div>
+      <div class="grid grid-3">
+        <div class="card feature glow-c"><div class="ico">🕹️</div><h3 data-i18n="drf1.t">Classic &amp; Modern Mode</h3><p data-i18n="drf1.p">Switch between crisp 1984-style Classic visuals and Modern Mode with detailed volcanic rock &amp; magma tiles, new Mechtron artwork and atmospheric glow.</p></div>
+        <div class="card feature glow-m"><div class="ico">🚁</div><h3 data-i18n="drf2.t">Rotor, laser &amp; dynamite</h3><p data-i18n="drf2.p">Hover through tight shafts with your rotor pack, clear cave creatures with your red visor laser and blast destructible walls with dynamite — watch the blast radius!</p></div>
+        <div class="card feature glow-c"><div class="ico">🌋</div><h3 data-i18n="drf3.t">20 handcrafted shafts</h3><p data-i18n="drf3.p">Increasingly complex caverns with magma walls, dark rooms with lanterns, cave rivers, lava tentacles and tricky routes to the trapped Humanoid.</p></div>
+        <div class="card feature glow-m"><div class="ico">⚡</div><h3 data-i18n="drf4.t">Power gauge &amp; bonus points</h3><p data-i18n="drf4.p">Every second drains your suit power — rescue fast to turn remaining power and unused dynamite sticks into high-score bonuses.</p></div>
+        <div class="card feature glow-c"><div class="ico">🏆</div><h3 data-i18n="drf5.t">Arcade high scores</h3><p data-i18n="drf5.p">Old-school 3-letter arcade initials picker and persistent Top-10 high-score table, plus the glowing Neon Irata title screen.</p></div>
+        <div class="card feature glow-m"><div class="ico">🎮</div><h3 data-i18n="drf6.t">Gamepad, keyboard &amp; touch</h3><p data-i18n="drf6.p">Tuned for gamepads and Android handhelds, full keyboard support on desktop, and touch controls on Android phones.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="d.kicker">Download</span><h2 data-i18n="drd.title">Get Neon Irata: Deep Rescue v1.0.0</h2><p data-i18n="d.sub">Free and open source. Pick your platform — all files are hosted on GitHub Releases.</p></div>
+      <div class="grid grid-3">
+        <article class="card dl glow-c">
+          <div class="platform">Windows</div>
+          <div class="file">NeonIrataDeepRescue-v1.0.0-Windows.zip</div>
+          <div class="size">52.2 MB</div>
+          <ol data-i18n="dr.d.win"><li>Unzip into its own folder (keep the .exe and .pck together).</li><li>Run <code>NeonIrataDeepRescue.exe</code>.</li><li>SmartScreen warning? “More info” → “Run anyway”.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-deep-rescue-v1.0.0/NeonIrataDeepRescue-v1.0.0-Windows.zip" data-i18n="dl.btn">Download</a>
+        </article>
+        <article class="card dl glow-c">
+          <div class="platform">Android</div>
+          <div class="file">NeonIrataDeepRescue-v1.0.0-Android.zip</div>
+          <div class="size">41.9 MB</div>
+          <ol data-i18n="dr.d.apk"><li>Unzip and install <code>NeonIrataDeepRescue-v1.0.0-Android.apk</code> (arm64).</li><li>Allow “Install unknown apps” for your file manager.</li><li>Phones: touch controls; handhelds: use the built-in pad.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-deep-rescue-v1.0.0/NeonIrataDeepRescue-v1.0.0-Android.zip" data-i18n="dl.btn">Download</a>
+        </article>
+        <article class="card dl glow-c">
+          <div class="platform">Linux / SteamOS</div>
+          <div class="file">NeonIrataDeepRescue-v1.0.0-Linux.tar.gz</div>
+          <div class="size">43.5 MB</div>
+          <ol data-i18n="dr.d.tgz"><li><code>tar xzf NeonIrataDeepRescue-v1.0.0-Linux.tar.gz</code></li><li>Start <code>./start.sh</code> in the new folder.</li><li>SteamOS: add <code>start.sh</code> as a non-Steam game.</li></ol>
+          <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-deep-rescue-v1.0.0/NeonIrataDeepRescue-v1.0.0-Linux.tar.gz" data-i18n="dl.btn">Download</a>
+        </article>
+      </div>
+      <div class="steam-art card glow-m">
+        <img class="smooth" style="image-rendering:auto" src="../assets/neon-irata-deep-rescue/capsule-wide.webp" width="920" height="430" loading="lazy" alt="Neon Irata: Deep Rescue Steam artwork: wide capsule 920×430" data-i18n-alt="drsa.alt">
+        <div class="sa-body dl">
+          <span class="status dev sa-tag" data-i18n="sa.tag">Optional · Steam / SteamOS / Steam Deck</span>
+          <div class="platform" data-i18n="sa.t">Steam Artwork Pack</div>
+          <div class="file">NeonIrataDeepRescue-v1.0.0-Steam-Artwork.zip</div>
+          <div class="size">4.0 MB</div>
+          <p data-i18n="drsa.p">Custom library artwork for Neon Irata: Deep Rescue as a non-Steam game: vertical capsule (600×900), wide capsule (920×430), hero banner (1920×620), transparent logo and icon (512×512). Includes an EN/DE README explaining which image goes where.</p>
+          <a class="btn btn-gold" href="https://github.com/Hubby72/Neon-Games/releases/download/neon-irata-deep-rescue-v1.0.0/NeonIrataDeepRescue-v1.0.0-Steam-Artwork.zip" data-i18n="sa.btn">⬇ Download artwork pack</a>
+        </div>
+      </div>
+      <p class="releases-link"><span data-i18n="d.all">Checksums, release notes &amp; all files:</span> <a href="https://github.com/Hubby72/Neon-Games/releases/tag/neon-irata-deep-rescue-v1.0.0" rel="noopener">github.com/Hubby72/Neon-Games/releases/tag/neon-irata-deep-rescue-v1.0.0</a></p>
+    </div>
+  </section>
+  <div class="divider"></div>
+
+  <section id="faq" class="faq">
+    <div class="wrap" style="max-width:900px">
+      <div class="section-head"><span class="kicker">FAQ</span><h2 data-i18n="q.title">Controllers &amp; platforms</h2></div>
+      <details open><summary data-i18n="drq1.q">How do Classic and Modern Mode differ?</summary><div class="ans" data-i18n="drq1.a">
+        <p><strong>Classic Mode</strong> recreates the clean 8-bit retro look of 1984. <strong>Modern Mode</strong> adds detailed volcanic rock &amp; lava tiles, the new Mechtron sprite, dynamic lighting and neon effects — both play with the exact same crisp controls and shaft layouts.</p>
+      </div></details>
+      <details><summary data-i18n="wq2.q">How do I add it to Steam / SteamOS?</summary><div class="ans" data-i18n="wq2.a">
+        <p>Steam → <em>Games</em> → <em>Add a Non-Steam Game</em> → browse to <code>start.sh</code> (tar.gz). On Steam Deck / SteamOS do this once in Desktop Mode, then launch it from Gaming Mode. The optional artwork pack gives it a proper library look.</p>
+      </div></details>
+      <details><summary data-i18n="wq3.q">Does it run on Android handhelds and phones?</summary><div class="ans" data-i18n="wq3.a">
+        <p>Yes — the arm64 APK works with the built-in controls of Android handhelds, and on phones you can play by touch.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="feedback">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker" data-i18n="drfb.kicker">Feedback · Neon Irata: Deep Rescue</span><h2 data-i18n="drfb.title">How deep did you reach?</h2><p data-i18n="drfb.sub">Feedback, ideas and bug reports are very welcome.</p></div>
+      <div class="card" style="max-width:720px">
+        <h3 data-i18n="fb.gh.t">Open a GitHub issue</h3>
+        <p data-i18n="fb.gh.p">Found a bug, have a feature idea or want to share feedback? Open an issue on GitHub.</p>
+        <a class="btn btn-primary" href="https://github.com/Hubby72/Neon-Games/issues/new" rel="noopener" data-i18n="fb.gh.btn">Open GitHub issue →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="license" style="padding-top:20px">
+    <div class="wrap">
+      <div class="notice">
+        <div class="ico">⚖️</div>
+        <div>
+          <h3 data-i18n="l.t">License &amp; disclaimer</h3>
+          <p data-i18n="drl.p">Neon Irata: Deep Rescue is released under the <strong>MIT License</strong>. It is a <strong>free, non-commercial fan project</strong> inspired by Activision's 1984 classic H.E.R.O. and is not affiliated with or endorsed by Activision or any other rights holder. All original names and trademarks belong to their respective owners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="lightbox smooth" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+  <button class="ctrl close" type="button" aria-label="Close">✕</button>
+  <button class="ctrl prev" type="button" aria-label="Previous">‹</button>
+  <img alt="">
+  <div class="cap"></div>
+  <button class="ctrl next" type="button" aria-label="Next">›</button>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="../index.html">NEON <span>GAMES</span></a>
+      <p style="margin-top:10px" data-i18n="footer.line">Built for retro handhelds, SteamOS &amp; desktop.</p>
+    </div>
+    <div class="links">
+      <a href="https://github.com/Hubby72/Neon-Games" rel="noopener">GitHub · Hubby72/Neon-Games</a>
+      <a href="https://github.com/Hubby72/Neon-Games/blob/main/LICENSE" rel="noopener" data-i18n="footer.license">MIT License</a>
+    </div>
+    <p class="tag" style="width:100%" data-i18n="footer.fan">Non-commercial fan project · not affiliated with the original rights holders</p>
+  </div>
+</footer>
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
